@@ -1,0 +1,2397 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: distribution.spec.ts >> Schedule Distribution and Analytics >> should enforce space constraints on drag and drop
+- Location: tests/distribution.spec.ts:45:7
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByText('Assign Session')
+Expected: visible
+Error: strict mode violation: getByText('Assign Session') resolved to 101 elements:
+    1) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka getByRole('button').filter({ hasText: 'Assign Session' }).first()
+    2) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka getByRole('button').filter({ hasText: 'Assign Session' }).nth(1)
+    3) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka getByRole('button').filter({ hasText: 'Assign Session' }).nth(2)
+    4) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka getByRole('button').filter({ hasText: 'Assign Session' }).nth(3)
+    5) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka getByRole('button').filter({ hasText: 'Assign Session' }).nth(4)
+    6) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka getByRole('button').filter({ hasText: 'Assign Session' }).nth(5)
+    7) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka locator('div:nth-child(2) > div:nth-child(3) > .jsx-8a52827b62be803c.w-full')
+    8) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka locator('div:nth-child(2) > div:nth-child(4) > .jsx-8a52827b62be803c.w-full')
+    9) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka locator('div:nth-child(2) > div:nth-child(5) > .jsx-8a52827b62be803c.w-full')
+    10) <span class="jsx-8a52827b62be803c hidden">Assign Session</span> aka locator('div:nth-child(2) > div:nth-child(6) > .jsx-8a52827b62be803c.w-full')
+    ...
+
+Call log:
+  - Expect "toBeVisible" with timeout 5000ms
+  - waiting for getByText('Assign Session')
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e6]
+        - heading "KCD NEW YORK 2026" [level=1] [ref=e11]
+      - navigation [ref=e12]:
+        - button "Timeline" [ref=e13]
+        - button "Analytics" [ref=e14]
+        - button "Results" [ref=e15]
+        - button "Spaces" [ref=e16]
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - generic [ref=e19]: "% Diversity 45.5%"
+          - generic [ref=e20]: Corps 0
+        - button "Balanced Fill" [ref=e21]
+        - button "Smart Fill" [ref=e22]
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - complementary [ref=e25]:
+          - generic [ref=e26]:
+            - heading "Unassigned Proposals" [level=2] [ref=e27]
+            - button [ref=e28]:
+              - img [ref=e29]
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - 'heading "Platform Engineering for AI Agents: Secure Claude Code on Kubernetes with KRO" [level=4] [ref=e34]'
+              - paragraph [ref=e35]: Carlos Santana, Raj Saha
+            - generic [ref=e36]:
+              - heading "Tuning the OpenTelemetry Collector Engine for Scale" [level=4] [ref=e37]
+              - paragraph [ref=e38]: Graziano Casto
+            - generic [ref=e39]:
+              - 'heading "Before You Migrate: Five Surprising Ingress-NGINX Behaviors You Need to Know" [level=4] [ref=e40]'
+              - paragraph [ref=e41]: Steven Jin
+            - generic [ref=e42]:
+              - 'heading "Building an AI Inference Gateway on Kubernetes: Model Routing, Rate Limiting & Cost Control" [level=4] [ref=e43]'
+              - paragraph [ref=e44]: Rohit Mishra
+            - generic [ref=e45]:
+              - 'heading "Uncovered: The Hard Truth About OpenTelemetry''s Vendor Neutrality" [level=4] [ref=e46]'
+              - paragraph [ref=e47]: Josh Lee
+            - generic [ref=e48]:
+              - 'heading "Disaggregated LLM Serving: A Kubernetes-Native Approach to Meeting AI SLOs" [level=4] [ref=e49]'
+              - paragraph [ref=e50]: Pete Cheslock
+            - generic [ref=e51]:
+              - 'heading "eBPF Meets the GPU: The Future of AI Infrastructure Observability" [level=4] [ref=e52]'
+              - paragraph [ref=e53]: Donia Chaiehloudj
+            - generic [ref=e54]:
+              - 'heading "When Your Kubernetes Ops Agent Goes Rogue: Blast Radius, Prompt Injection, and Isolation" [level=4] [ref=e55]'
+              - paragraph [ref=e56]: Lewis Denham-Parry
+            - generic [ref=e57]:
+              - 'heading "The Sixth Sense: Finding “Dead” Metrics and Silent Alerts in Your Monitoring" [level=4] [ref=e58]'
+              - paragraph [ref=e59]: Dima Lazerka
+            - generic [ref=e60]:
+              - heading "Are You an Asset… or a Liability?" [level=4] [ref=e61]
+              - paragraph [ref=e62]: Danielle Cook, Simon Forster
+            - generic [ref=e63]:
+              - 'heading "Platform Engineering Starts at the Node: The Power of Immutable Operating Systems" [level=4] [ref=e64]'
+              - paragraph [ref=e65]: Fabrizio Sgura
+            - generic [ref=e66]:
+              - heading "Kernel fundamentals for the Kubernetes User" [level=4] [ref=e67]
+              - paragraph [ref=e68]: Marina Moore
+            - generic [ref=e69]:
+              - 'heading "The Spec Is the Skill: Why CLAUDE.md and agents.md Are the New Architecture Artifacts" [level=4] [ref=e70]'
+              - paragraph [ref=e71]: Michael Forrester
+            - generic [ref=e72]:
+              - 'heading "Platform Engineering Without the Cloud: Lessons from On-Premises at Scale" [level=4] [ref=e73]'
+              - paragraph [ref=e74]: Lev Andelman
+            - generic [ref=e75]:
+              - heading "Telemetry That Matters" [level=4] [ref=e76]
+              - paragraph [ref=e77]: Diana Todea, Carol Valencia, Josh Lee
+            - generic [ref=e78]:
+              - heading "Your IDP Is 80% of the Agent Governance Layer You Need" [level=4] [ref=e79]
+              - paragraph [ref=e80]: Michael Forrester
+            - generic [ref=e81]:
+              - heading "AI Agents Without a Harness Are Your Next Incident" [level=4] [ref=e82]
+              - paragraph [ref=e83]: Engin Diri
+            - generic [ref=e84]:
+              - 'heading "Transparent by Design: Shipping Artifacts and Evidence for Supply Chain Security" [level=4] [ref=e85]'
+              - paragraph [ref=e86]: Brandt Keller
+            - generic [ref=e87]:
+              - 'heading "You Know I''m BMad: How Structured AI Development Beat Vibe Coding at Its Own Game" [level=4] [ref=e88]'
+              - paragraph [ref=e89]: Henrik Rexed
+            - generic [ref=e90]:
+              - heading "Fast-Starting and More Secure Container Images and AI Artifacts" [level=4] [ref=e91]
+              - paragraph [ref=e92]: Gerry Seidman
+            - generic [ref=e93]:
+              - 'heading "Staying in Sync: Managing Upgrades in OpenTofu and Terraform Modules" [level=4] [ref=e94]'
+              - paragraph [ref=e95]: Fabrizio Sgura
+            - generic [ref=e96]:
+              - 'heading "Observability in the Matrix: Choosing the Right AI Agent to Escape the Chaos" [level=4] [ref=e97]'
+              - paragraph [ref=e98]: Henrik Rexed
+            - generic [ref=e99]:
+              - 'heading "Code, Secure, Deploy: GenAI’s Magic for Kubernetes Security" [level=4] [ref=e100]'
+              - paragraph [ref=e101]: Elad Hirsch
+            - generic [ref=e102]:
+              - heading "Your Platform Adoption Rate Is a Security Metric. You Just Didn't Know It" [level=4] [ref=e103]
+              - paragraph [ref=e104]: Atulpriya Sharma
+            - generic [ref=e105]:
+              - 'heading "Gateway API in Practice: From Ingress Controllers to Kubernetes-Native Gateways" [level=4] [ref=e106]'
+              - paragraph [ref=e107]: Abhinav Dubey
+            - generic [ref=e108]:
+              - heading "Your GPUs Don't Clear Memory Between Jobs (And What That Means for Your AI Platform)" [level=4] [ref=e109]
+              - paragraph [ref=e110]: Lewis Denham-Parry
+            - generic [ref=e111]:
+              - 'heading "The Road Less Traveled in Cloud Native: Getting Involved Beyond Code" [level=4] [ref=e112]'
+              - paragraph [ref=e113]: Danielle Cook
+            - generic [ref=e114]:
+              - 'heading "Build an IDP, Then Break It with an Agent: A Live Governance Stress Test" [level=4] [ref=e115]'
+              - paragraph [ref=e116]: Michael Forrester
+            - generic [ref=e117]:
+              - heading "Life of a Packet in Istio Ambient" [level=4] [ref=e118]
+              - paragraph [ref=e119]: Steven Jin
+            - generic [ref=e120]:
+              - 'heading "Patch Me If You Can: What CVEs Reveal About OSS & CNCF Security Hygiene" [level=4] [ref=e121]'
+              - paragraph [ref=e122]: John Amaral, Beatriz Datangel
+            - generic [ref=e123]:
+              - 'heading "From Runbooks to Self-Organized Clusters: AI Agents in Platform Engineering" [level=4] [ref=e124]'
+              - paragraph [ref=e125]: Engin Diri
+            - generic [ref=e126]:
+              - 'heading "Assume Breach: Mapping the OWASP Kubernetes Top Ten to Containment, Not Just Prevention" [level=4] [ref=e127]'
+              - paragraph [ref=e128]: Lewis Denham-Parry
+            - generic [ref=e129]:
+              - 'heading "When Domains Collide: AI, Security & FinOps Inside the Platform Engineering Stack" [level=4] [ref=e130]'
+              - paragraph [ref=e131]: Fabrizio Sgura, Graziano Casto, Dolis Sharma, Alessandro Cannarella, Aakansha Priya
+            - generic [ref=e132]:
+              - heading "Measuring the Stages of Open Source Adoption" [level=4] [ref=e133]
+              - paragraph [ref=e134]: Avi Press
+            - generic [ref=e135]:
+              - 'heading "Vibe Coding a Backport: Deep Dive into Backported Patch Generation" [level=4] [ref=e136]'
+              - paragraph [ref=e137]: John Amaral, Beatriz Datangel
+            - generic [ref=e138]:
+              - 'heading "The Legend of Config: Breath of the Cluster" [level=4] [ref=e139]'
+              - paragraph [ref=e140]: Henrik Rexed
+            - generic [ref=e141]:
+              - 'heading "From Hype to Production: CNCF-Native LLMOps with Kubeflow, KServe, LangChain & LangSmith" [level=4] [ref=e142]'
+              - paragraph [ref=e143]: Elad Hirsch
+            - generic [ref=e144]:
+              - heading "Evolving with the Open Source GenAI Ecosystem" [level=4] [ref=e145]
+              - paragraph [ref=e146]: Alena Wang, Tara Tufano
+            - generic [ref=e147]:
+              - heading "The Business Case for GitOps" [level=4] [ref=e148]
+              - paragraph [ref=e149]: Jake Pineda
+            - generic [ref=e150]:
+              - 'heading "agentctl: kubectl for Your AI Agents and MCP Servers" [level=4] [ref=e151]'
+              - paragraph [ref=e152]: Andrew Espira
+            - generic [ref=e153]:
+              - heading "Trace Collector Dropped my Error Span -- Here's How DRA Could Have Saved It" [level=4] [ref=e154]
+              - paragraph [ref=e155]: Abhinav Dahiya
+            - generic [ref=e156]:
+              - 'heading "Platform Engineering in Emerging Markets: Building Developer Platforms with Limited Resources" [level=4] [ref=e157]'
+              - paragraph [ref=e158]: Ayesha Yege
+            - generic [ref=e159]:
+              - 'heading "Untrusted Code & Autonomous Minds: Hardening AI Agent Runtimes on K8s" [level=4] [ref=e160]'
+              - paragraph [ref=e161]: Victor S. Recio
+            - generic [ref=e162]:
+              - 'heading "From Dev Environment to Production Breach: Developer Access into Supply Chain Breaches" [level=4] [ref=e163]'
+              - paragraph [ref=e164]: Dwayne McDaniel
+            - generic [ref=e165]:
+              - 'heading "Post-Mortem of a Container Breach: Forensics in the Cloud-Native Era" [level=4] [ref=e166]'
+              - paragraph [ref=e167]: Saurabh Mishra
+            - generic [ref=e168]:
+              - heading "Making Kubernetes Self-Explaining" [level=4] [ref=e169]
+              - paragraph [ref=e170]: Rajan Sharma
+            - generic [ref=e171]:
+              - heading "Scaling AI Agents the Cloud Native Way with Kagent" [level=4] [ref=e172]
+              - paragraph [ref=e173]: Jet Chiang, Arka Bhattacharya
+            - generic [ref=e174]:
+              - 'heading "Crossing Planes: Backstage + Crossplane for the Ultimate for Platform Magic" [level=4] [ref=e175]'
+              - paragraph [ref=e176]: Lev Andelman
+            - generic [ref=e177]:
+              - 'heading "Autonomous Kubernetes: Using AI Agents to Self-Heal Your Clusters" [level=4] [ref=e178]'
+              - paragraph [ref=e179]: Rohit Mishra
+            - generic [ref=e180]:
+              - heading "Observability for in-house or Cloud Native Platform via Open Source Tools" [level=4] [ref=e181]
+              - paragraph [ref=e182]: Syed Usman Ahmad
+            - generic [ref=e183]:
+              - 'heading "Agentic Observability Pipelines: Using Agents to Kill the Last Manual Bottleneck" [level=4] [ref=e184]'
+              - paragraph [ref=e185]: Noam Levy
+            - generic [ref=e186]:
+              - 'heading "Solving Secrets Sprawl Takes More Than Security: Why Machine Identity Is Everyone''s Problem" [level=4] [ref=e187]'
+              - paragraph [ref=e188]: Dwayne McDaniel
+            - generic [ref=e189]:
+              - 'heading "From Apps to Infrastructure: A Cloud-Native GitOps-First Approach" [level=4] [ref=e190]'
+              - paragraph [ref=e191]: Julien Semaan
+            - generic [ref=e192]:
+              - 'heading "Scalable p99 Observability in Kubernetes: Outcome-Aware Telemetry Without the Cost Explosion" [level=4] [ref=e193]'
+              - paragraph [ref=e194]: Varun Raj
+            - generic [ref=e195]:
+              - 'heading "From YAML to Syscalls: Eliminating Improvisation in Security" [level=4] [ref=e196]'
+              - paragraph [ref=e197]: Miguel De Los Santos
+            - generic [ref=e198]:
+              - 'heading "SENTINEL: Observability for the AI That Observes Your Systems" [level=4] [ref=e199]'
+              - paragraph [ref=e200]: Andrew Espira
+            - generic [ref=e201]:
+              - 'heading "Why Your Kubernetes Cluster Will Fail: Lessons from 1 Million Real-World Incidents" [level=4] [ref=e202]'
+              - paragraph [ref=e203]: Mickael Alliel
+            - generic [ref=e204]:
+              - 'heading "AI Can''t Teach You Jiu-Jitsu: Developing Your Craft in the Age of AI" [level=4] [ref=e205]'
+              - paragraph [ref=e206]: Tim Banks
+            - generic [ref=e207]:
+              - 'heading "OpenClaw, NanoClaw, *Claw: What Platform Engineers Need to Claw Now!" [level=4] [ref=e208]'
+              - paragraph [ref=e209]: Engin Diri
+            - generic [ref=e210]:
+              - 'heading "Zero Trust for APIs: From Edge to Mesh with Istio" [level=4] [ref=e211]'
+              - paragraph [ref=e212]: Mofesola Babalola, Hannah Olukoye
+            - generic [ref=e213]:
+              - 'heading "State-Aware Load Balancing in Kubernetes: Reducing p99 Tail Latency at Scale" [level=4] [ref=e214]'
+              - paragraph [ref=e215]: Varun Raj
+            - generic [ref=e216]:
+              - heading "How Secure is Your Base Image? A Live Security Test of Popular Linux Containers" [level=4] [ref=e217]
+              - paragraph [ref=e218]: John Amaral, Beatriz Datangel
+            - generic [ref=e219]:
+              - heading "Why AI Readiness is a Platform Engineering Problem" [level=4] [ref=e220]
+              - paragraph [ref=e221]: Nicola Campagna
+            - generic [ref=e222]:
+              - 'heading "Don''t Panic: It''s Not Just You - LLM Trace Sampling Doesn''t Work" [level=4] [ref=e223]'
+              - paragraph [ref=e224]: Noam Levy
+            - generic [ref=e225]:
+              - heading "A Practical Guide to Running LLMs on Kubernetes" [level=4] [ref=e226]
+              - paragraph [ref=e227]: Rohit Mishra
+            - generic [ref=e228]:
+              - 'heading "Zero-Downtime Telemetry: Hot Reloading OpenTelemetry Collector Pipelines" [level=4] [ref=e229]'
+              - paragraph [ref=e230]: Amir Jakoby
+            - generic [ref=e231]:
+              - 'heading "Ingress-Nginx: The Day After" [level=4] [ref=e232]'
+              - paragraph [ref=e233]: Nicolas Mengin, Emile Vauge
+            - generic [ref=e234]:
+              - 'heading "Fast, Smart, and Harmless: Building an AI SRE That Debugs K8s Without Breaking Production" [level=4] [ref=e235]'
+              - paragraph [ref=e236]: Nero Chen, Jacob Lee, Sean liu
+            - generic [ref=e237]:
+              - 'heading "Testing the Testers: Regression Testing for K8s-Driven Agentic Systems" [level=4] [ref=e238]'
+              - paragraph [ref=e239]: Mickael Alliel
+            - generic [ref=e240]:
+              - heading "Your Platform Enforces the Rules — But Does It Help You Follow Them?" [level=4] [ref=e241]
+              - paragraph [ref=e242]: Johan Heimar Prieto Benavides
+            - generic [ref=e243]:
+              - 'heading "Self-Optimizing Kubernetes: AI Agents for Karpenter at 1000+ Node Scale" [level=4] [ref=e244]'
+              - paragraph [ref=e245]: Aditya Mohan
+            - generic [ref=e246]:
+              - 'heading "The Full Picture: Visualizing Service \"Fullness\" to Rethink Saturation Prevention" [level=4] [ref=e247]'
+              - paragraph [ref=e248]: Tal Nordan
+            - generic [ref=e249]:
+              - 'heading "Composable Kubernetes: Rethinking How We Build, Secure, and Scale Systems" [level=4] [ref=e250]'
+              - paragraph [ref=e251]: Mickael Alliel
+            - generic [ref=e252]:
+              - heading "Your Secrets Pipeline Assumes IRSA - Ours Can't" [level=4] [ref=e253]
+              - paragraph [ref=e254]: Prateek Kumar
+            - generic [ref=e255]:
+              - 'heading "Breaking the Hardware Lab: Scalable, Cost-Efficient Digital Twins for Cloud-Native Storage" [level=4] [ref=e256]'
+              - paragraph [ref=e257]: Jitendra Singh
+            - generic [ref=e258]:
+              - 'heading "Choosing the Right Storage for LLM Training on K8s: A Framework for Large-Scale Clusters" [level=4] [ref=e259]'
+              - paragraph [ref=e260]: Joe Zhou
+            - generic [ref=e261]:
+              - heading "Unlocking CI Performance in the Age of Agentic Development" [level=4] [ref=e262]
+              - paragraph [ref=e263]: Scott McAllister
+            - generic [ref=e264]:
+              - heading "How We Achieved a 40x Speedup with Custom Codegen for OTTL" [level=4] [ref=e265]
+              - paragraph [ref=e266]: Amir Jakoby
+            - generic [ref=e267]:
+              - heading "From LLMs to Agentic Systems in Kubernetes" [level=4] [ref=e268]
+              - paragraph [ref=e269]: Abhinav Dubey
+            - generic [ref=e270]:
+              - 'heading "KubeAIOps: Design Patterns and Strategies for AI-Driven Application Management on Kubernetes" [level=4] [ref=e271]'
+              - paragraph [ref=e272]: Rachel Leekin, Flamur Gogolli
+            - generic [ref=e273]:
+              - heading "Observing Kubernetes Policies with Kyverno and VictoriaMetrics" [level=4] [ref=e274]
+              - paragraph [ref=e275]: Diana Todea, Cortney Nickerson
+            - generic [ref=e276]:
+              - heading "Introduction to TAG Infrastructure" [level=4] [ref=e277]
+              - paragraph [ref=e278]: Dylan Page
+            - generic [ref=e279]:
+              - 'heading "You Can’t Vibe Your Way to Production: Why Compliance is the New DevEx" [level=4] [ref=e280]'
+              - paragraph [ref=e281]: Nicola Campagna
+            - generic [ref=e282]:
+              - heading "Multi-Arch VM deployment options with KubeVirt + CDI" [level=4] [ref=e283]
+              - paragraph [ref=e284]: C. A. Fillekes
+            - generic [ref=e285]:
+              - heading "Tracing the Internals of a Cloud-Native Database" [level=4] [ref=e286]
+              - paragraph [ref=e287]: Joshua Lee
+            - generic [ref=e288]:
+              - 'heading "StatefulSets at Scale: Blue/Green Operators and Custom Autoscaling in Production" [level=4] [ref=e289]'
+              - paragraph [ref=e290]: Khrystyna Terletska
+            - generic [ref=e291]:
+              - 'heading "Empathy as Infrastructure: Platform Engineering in Lambda’s Hardware-First Culture" [level=4] [ref=e292]'
+              - paragraph [ref=e293]: Dylan Page
+            - generic [ref=e294]:
+              - 'heading "Kubernetes Is Expensive,Until It Isn’t: Lessons from Optimizing EKS at Scale" [level=4] [ref=e295]'
+              - paragraph [ref=e296]: Rahul Tanniru
+            - generic [ref=e297]:
+              - heading "What information are package & container registries hiding from you?" [level=4] [ref=e298]
+              - paragraph [ref=e299]: Avi Press
+            - generic [ref=e300]:
+              - heading "Scaling Production RAG Systems with Kubernetes" [level=4] [ref=e301]
+              - paragraph [ref=e302]: Samir Sengupta
+            - generic [ref=e303]:
+              - heading "Building AI-Native, Kubernetes-First Platforms for PEs, SREs, and Developers" [level=4] [ref=e304]
+              - paragraph [ref=e305]: Lakmal Warusawithana
+            - generic [ref=e306]:
+              - heading "Can you trust your coding agent to deploy k8s" [level=4] [ref=e307]
+              - paragraph [ref=e308]: Albert Zhao
+            - generic [ref=e309]:
+              - 'heading "No More War Rooms: Kubernetes MCP Servers + Agentic AI for Autonomous Multi-Cluster Remediation" [level=4] [ref=e310]'
+              - paragraph [ref=e311]: Bruno Chauvet
+            - generic [ref=e312]:
+              - 'heading "What is Sovereign AI?: How to Stay in Control and Protect Sensitive Data" [level=4] [ref=e313]'
+              - paragraph [ref=e314]: Anjelica Ambrosio
+            - generic [ref=e315]:
+              - heading "Overcoming the Fallacies of Distributed Systems with Chaos Mesh and Kubernetes" [level=4] [ref=e316]
+              - paragraph [ref=e317]: Lev Andelman
+            - generic [ref=e318]:
+              - 'heading "Sustainable Distributed Tracing: Resource-Efficient Open Source Alternatives" [level=4] [ref=e319]'
+              - paragraph [ref=e320]: Diana Todea
+            - generic [ref=e321]:
+              - heading "Who Goes There? Actively Detecting Intruders With Cyber Deception Tools" [level=4] [ref=e322]
+              - paragraph [ref=e323]: Dwayne McDaniel
+            - generic [ref=e324]:
+              - heading "Engineering a High Performance Feedback Loop for Your Platform" [level=4] [ref=e325]
+              - paragraph [ref=e326]: Abhinav Dubey, Graziano Casto
+            - generic [ref=e327]:
+              - 'heading "Are You AI Ready?: How to Design AI Infrastructure with DevOps Principles" [level=4] [ref=e328]'
+              - paragraph [ref=e329]: Anjelica Ambrosio
+            - generic [ref=e330]:
+              - heading "Human-AI Collaboration for Fraud Detection on Cloud-Native Platforms" [level=4] [ref=e331]
+              - paragraph [ref=e332]: Harender Singh
+            - generic [ref=e333]:
+              - 'heading "Better Together: Leveraging Your Observability Tools as a SIEM" [level=4] [ref=e334]'
+              - paragraph [ref=e335]: Mathias Palmersheim
+            - generic [ref=e336]:
+              - heading "Real-World OpenTelemetry Collector Extensions from Logs to Spans" [level=4] [ref=e337]
+              - paragraph [ref=e338]: Raphael Manke
+            - generic [ref=e339]:
+              - heading "Type-safe Postgres access in cloud-native applications with sqlc" [level=4] [ref=e340]
+              - paragraph [ref=e341]: Nikolay Kuznetsov
+            - generic [ref=e342]:
+              - 'heading "The Future of Observability is Open: Iceberg and OpenTelemetry" [level=4] [ref=e343]'
+              - paragraph [ref=e344]: Joshua Lee
+            - generic [ref=e345]:
+              - heading "How to Use an AI Assistant with Your Monitoring System" [level=4] [ref=e346]
+              - paragraph [ref=e347]: Dima Lazerka
+            - generic [ref=e348]:
+              - heading "The End of Static Pipelines - AI Inside the OTel Collector" [level=4] [ref=e349]
+              - paragraph [ref=e350]: Amir Jakoby
+            - generic [ref=e351]:
+              - 'heading "Serverless Platforms: Functions, Containers, and WASM Oh My!" [level=4] [ref=e352]'
+              - paragraph [ref=e353]: Jason Smith
+            - generic [ref=e354]:
+              - heading "Not Auto-Healing — But Smart Enough to Tell You What to Fix" [level=4] [ref=e355]
+              - paragraph [ref=e356]: Johan Heimar Prieto Benavides
+            - generic [ref=e357]:
+              - 'heading "The AI ROI Reality Check: What the Numbers Actually Say" [level=4] [ref=e358]'
+              - paragraph [ref=e359]: Andrew Miller
+            - generic [ref=e360]:
+              - heading "Multi-Arch KubeVirt and CDI" [level=4] [ref=e361]
+              - paragraph [ref=e362]: C. A. Fillekes
+            - generic [ref=e363]:
+              - 'heading "Infrastructure at Scale Using ArgoCD: Master-Slave Architecture & App of Apps" [level=4] [ref=e364]'
+              - paragraph [ref=e365]: Nitish Mane
+            - generic [ref=e366]:
+              - 'heading "10 Billion Downloads: Insights and Trends in Open Source" [level=4] [ref=e367]'
+              - paragraph [ref=e368]: Avi Press
+            - generic [ref=e369]:
+              - 'heading "Shift-Left Kubernetes Security: From Threat Modeling to Supply Chain Guardrails" [level=4] [ref=e370]'
+              - paragraph [ref=e371]: Mahender Mangalasri
+            - generic [ref=e372]:
+              - 'heading "From POC to Production: Gateway API in Action" [level=4] [ref=e373]'
+              - paragraph [ref=e374]: Nicolas Mengin, Emile Vauge
+            - generic [ref=e375]:
+              - heading "Event-Driven Kubernetes Operators as a Platform Engineering Primitive" [level=4] [ref=e376]
+              - paragraph [ref=e377]: Avinash Sabat
+            - generic [ref=e378]:
+              - heading "Building a Production Multi-Agent Debugging System for Kubernetes with Semantic Kernel" [level=4] [ref=e379]
+              - paragraph [ref=e380]: Shridivya Sharma
+            - generic [ref=e381]:
+              - heading "From Model Transparency to Decision Justification in Cloud-Native AI" [level=4] [ref=e382]
+              - paragraph [ref=e383]: Harender Singh
+            - generic [ref=e384]:
+              - 'heading "AI-Augmented Replatforming: Modernizing Enterprise Workloads with Kubernetes" [level=4] [ref=e385]'
+              - paragraph [ref=e386]: Saurabh Mishra
+            - generic [ref=e387]:
+              - 'heading "The Hidden Cost of AI Pipelines: Controlling ML Compute with Kubernetes" [level=4] [ref=e388]'
+              - paragraph [ref=e389]: Rajaniesh Kaushikk
+            - generic [ref=e390]:
+              - 'heading "Control Plane Intrusion: Hardening Authentication and Security in Kubernetes" [level=4] [ref=e391]'
+              - paragraph [ref=e392]: Victor S. Recio
+            - generic [ref=e393]:
+              - 'heading "Unleashing the Future of Kubernetes Networking: How GatewayAPI Transforms Pod Exposure" [level=4] [ref=e394]'
+              - paragraph [ref=e395]: Nicolas Mengin, Emile Vauge
+            - generic [ref=e396]:
+              - 'heading "From Scripted to Smart: How to Systematically Humanize Your AI Sales Agent" [level=4] [ref=e397]'
+              - paragraph [ref=e398]: Lior Mechlovich
+            - generic [ref=e399]:
+              - heading "What Does ‘Cloud Native’ Mean for Databases? Let’s Look at Code and Find Out!" [level=4] [ref=e400]
+              - paragraph [ref=e401]: Robert Hodges
+            - generic [ref=e402]:
+              - 'heading "Operating Kubernetes at Scale: Lessons from the EKS Control Plane" [level=4] [ref=e403]'
+              - paragraph [ref=e404]: Jai Devmane
+            - generic [ref=e405]:
+              - heading "Tracing the Internals of a Cloud-Native Database" [level=4] [ref=e406]
+              - paragraph [ref=e407]: Josh Lee
+            - generic [ref=e408]:
+              - 'heading "Fast, Consistent, and Scalable: E2E Testing with Kubernetes and networking magic" [level=4] [ref=e409]'
+              - paragraph [ref=e410]: Noam Levy
+            - generic [ref=e411]:
+              - heading "Optimizing observability costs with OpenTelemetry" [level=4] [ref=e412]
+              - paragraph [ref=e413]: Amanda Sopkin
+            - generic [ref=e414]:
+              - heading "From Zero Trust to SPIFFE" [level=4] [ref=e415]
+              - paragraph [ref=e416]: Jeffrey Ellin
+            - generic [ref=e417]:
+              - 'heading "No kubectl, No Problem: The Future with Conversational Kubernetes" [level=4] [ref=e418]'
+              - paragraph [ref=e419]: Will Case
+            - generic [ref=e420]:
+              - 'heading "Building a Sturdier Cloud with AWS EKS and Karpenter: Engineering Cost-Savings into Your Clusters" [level=4] [ref=e421]'
+              - paragraph [ref=e422]: Elad Hirsch
+            - generic [ref=e423]:
+              - heading "Cost-Effective Monitoring in Kubernetes" [level=4] [ref=e424]
+              - paragraph [ref=e425]: Dima Lazerka
+            - generic [ref=e426]:
+              - 'heading "Accelerating Innovation: How Event-Driven Architecture Supercharges Time to Market" [level=4] [ref=e427]'
+              - paragraph [ref=e428]: Lucas Massena
+            - generic [ref=e429]:
+              - heading "Let's Build a Distributed Data Platform with ClickHouse & Kubernetes" [level=4] [ref=e430]
+              - paragraph [ref=e431]: Robert Hodges
+            - generic [ref=e432]:
+              - 'heading "When Data Lies: Detecting Silent Corruption in AI Pipelines with Agentic Systems and Kubernetes" [level=4] [ref=e433]'
+              - paragraph [ref=e434]: Rajaniesh Kaushikk
+            - generic [ref=e435]:
+              - 'heading "Stop Guessing, Start Measuring: Evaluations with Pydantic AI" [level=4] [ref=e436]'
+              - paragraph [ref=e437]: Andrew Miller
+            - generic [ref=e438]:
+              - 'heading "Vector Search at Scale: What Actually Breaks in Production" [level=4] [ref=e439]'
+              - paragraph [ref=e440]: Rajaniesh Kaushikk
+            - generic [ref=e441]:
+              - heading "Baby’s First Data Lakehouse - Learn About the New Tech for Big Data by Building It Yourself" [level=4] [ref=e442]
+              - paragraph [ref=e443]: Robert Hodges
+            - generic [ref=e444]:
+              - 'heading "When Logging Becomes The Outage: Escaping the ECS Logging Trap" [level=4] [ref=e445]'
+              - paragraph [ref=e446]: Rahul Tanniru
+            - generic [ref=e447]:
+              - heading "Secrets Synchronization in Kubernetes Using Open Source Controllers" [level=4] [ref=e448]
+              - paragraph [ref=e449]: Avinash Sabat
+            - generic [ref=e450]:
+              - 'heading "Squeeze Every Core: VPA + Advanced Scheduler + Karpenter for Maximum Cluster Efficiency" [level=4] [ref=e451]'
+              - paragraph [ref=e452]: Bruno Chauvet
+            - generic [ref=e453]:
+              - 'heading "Policy-as-Code in Kubernetes: Scaling Governance Without Friction" [level=4] [ref=e454]'
+              - paragraph [ref=e455]: Nikunj Doshi
+            - generic [ref=e456]:
+              - 'heading "The Devil Was Never in the Details: Code, AI, and the Rise of the Deep Generalist" [level=4] [ref=e457]'
+              - paragraph [ref=e458]: Tim Banks
+            - generic [ref=e459]:
+              - 'heading "Valkey on Kubernetes: High-Performance, Low-Latency Deployments for Scalable Clusters" [level=4] [ref=e460]'
+              - paragraph [ref=e461]: Roberto Luna Rojas
+            - generic [ref=e462]:
+              - 'heading "Magical Mystery Tour: A roundup of Observability Datastores" [level=4] [ref=e463]'
+              - paragraph [ref=e464]: Joshua Lee
+            - generic [ref=e465]:
+              - 'heading "Scale Your AI Without Breaking the Bank: Setting Up AI Databases with TiDB" [level=4] [ref=e466]'
+              - paragraph [ref=e467]: Andrew Miller
+            - generic [ref=e468]:
+              - 'heading "Green Pods: Architecting Sustainable Kubernetes for the AI Era" [level=4] [ref=e469]'
+              - paragraph [ref=e470]: Rachel Leekin
+            - generic [ref=e471]:
+              - heading "Opensource cloudnative observability, there is a new cat in town!" [level=4] [ref=e472]
+              - paragraph [ref=e473]: Reza Ramezanpour
+            - generic [ref=e474]:
+              - 'heading "Building Real-Time AI Data Platforms on Kubernetes: From Batch ETL to Event-Driven Intelligence" [level=4] [ref=e475]'
+              - paragraph [ref=e476]: Rakesh Kumar Gourineni
+            - generic [ref=e477]:
+              - 'heading "Harmony in Chaos: Making MCP Orchestration LLM Ready" [level=4] [ref=e478]'
+              - paragraph [ref=e479]: Will Case
+            - generic [ref=e480]:
+              - heading "Governance and Auditability of AI-Driven Retail Decision Pipelines in Cloud-Native Architectures" [level=4] [ref=e481]
+              - paragraph [ref=e482]: Prithvi raj Veluchamy
+            - generic [ref=e483]:
+              - heading "Adaptive Encryption Using Artificial Intelligence for Next-Generation Data Security" [level=4] [ref=e484]
+              - paragraph [ref=e485]: Satyanarayana Varma Gadiraju
+            - generic [ref=e486]:
+              - 'heading "Kobayashi Maru for Platform Owners: Making Upgrades Winnable with ClusterAPI and Chainsaw" [level=4] [ref=e487]'
+              - paragraph [ref=e488]: Tyler Auerbeck
+            - generic [ref=e489]:
+              - heading "Kubernetes API Server Bottlenecks You Didn’t Know You Had" [level=4] [ref=e490]
+              - paragraph [ref=e491]: Nikunj Doshi
+            - generic [ref=e492]:
+              - heading "Easy Mode Monitoring and Logging with Shiftmon" [level=4] [ref=e493]
+              - paragraph [ref=e494]: Mathias Palmersheim
+            - generic [ref=e495]:
+              - heading "Scaling Time Series Observability with Performance and Flexibility" [level=4] [ref=e496]
+              - paragraph [ref=e497]: Mathias Palmersheim
+            - generic [ref=e498]:
+              - heading "Building Autonomous, Observability-Driven AI Systems" [level=4] [ref=e499]
+              - paragraph [ref=e500]: Juan Petter
+            - generic [ref=e501]:
+              - heading "Middleware Automation and DevOps for Intelligent Cloud-Native Systems" [level=4] [ref=e502]
+              - paragraph [ref=e503]: Jyothi Siva Rama Krishna Terli
+            - generic [ref=e504]:
+              - heading "The Future of Telecom Billing and Revenue Management Using Agentic AI in 2026" [level=4] [ref=e505]
+              - paragraph [ref=e506]: Balu Chavan
+            - generic [ref=e507]:
+              - 'heading "Direct Ingestion at Scale: Real-Time Thermal and Weather Streaming with Python and Snowpipe" [level=4] [ref=e508]'
+              - paragraph [ref=e509]: Timothy Spann
+            - generic [ref=e510]:
+              - 'heading "Debugging Production Incidents: A Kubernetes War Story" [level=4] [ref=e511]'
+              - paragraph [ref=e512]: Nikunj Doshi
+            - generic [ref=e513]:
+              - heading "Designing Cloud Native Integration Platforms with API Led Microservices" [level=4] [ref=e514]
+              - paragraph [ref=e515]: Venkata Pavan Kumar Gummadi
+            - generic [ref=e516]:
+              - heading "Adaptive Vulnerability Management for Kubernetes Based Cloud Native Systems" [level=4] [ref=e517]
+              - paragraph [ref=e518]: Srinivasa Rao Gunda
+            - generic [ref=e519]:
+              - 'heading "Governing AI Agents in Microsoft AI Foundry: From Experiment to Enterprise Control" [level=4] [ref=e520]'
+              - paragraph [ref=e521]: Himanshu Goil
+            - generic [ref=e522]:
+              - heading "Designing for Humans, Optimizing for AI" [level=4] [ref=e523]
+              - paragraph [ref=e524]: Layshi Curbelo
+            - generic [ref=e525]:
+              - 'heading "From Stress to Success: How Laughter Can Save Your Workplace (and Your Sanity)" [level=4] [ref=e526]'
+              - paragraph [ref=e527]: Stefano Iaboni
+            - generic [ref=e528]:
+              - heading "Operating Microservices at Scale on Kubernetes (EKS)" [level=4] [ref=e529]
+              - paragraph [ref=e530]: Mukesh Aurangabadkar
+            - generic [ref=e531]:
+              - 'heading "Kubernetes at Your Fingertips: Getting Started Locally" [level=4] [ref=e532]'
+              - paragraph [ref=e533]: Will Case
+        - generic [ref=e535]:
+          - generic [ref=e536]:
+            - heading "The Forum" [level=3] [ref=e539]
+            - heading "The East Hub" [level=3] [ref=e544]
+            - generic [ref=e548]:
+              - heading "MEZZANINE (A)" [level=3] [ref=e549]
+              - generic [ref=e550]:
+                - generic [ref=e551]: AI
+                - generic [ref=e552]: Beginner
+            - generic [ref=e553]:
+              - heading "MEZZANINE (B)" [level=3] [ref=e554]
+              - generic [ref=e555]:
+                - generic [ref=e556]: Platform Engineering
+                - generic [ref=e557]: Intermediate
+            - generic [ref=e558]:
+              - heading "MEZZANINE (C)" [level=3] [ref=e559]
+              - generic [ref=e560]:
+                - generic [ref=e561]: Security
+                - generic [ref=e562]: Advanced
+          - generic [ref=e563]:
+            - generic [ref=e564]:
+              - generic [ref=e565]: 08:00 AM
+              - button [active] [ref=e567]:
+                - img [ref=e568]
+              - button [ref=e570]:
+                - img [ref=e571]
+              - button [ref=e573]:
+                - img [ref=e574]
+              - button [ref=e576]:
+                - img [ref=e577]
+              - button [ref=e579]:
+                - img [ref=e580]
+            - generic [ref=e581]:
+              - generic [ref=e582]: 09:00 AM
+              - button [ref=e584]:
+                - img [ref=e585]
+              - button [ref=e587]:
+                - img [ref=e588]
+              - button [ref=e590]:
+                - img [ref=e591]
+              - button [ref=e593]:
+                - img [ref=e594]
+              - button [ref=e596]:
+                - img [ref=e597]
+            - generic [ref=e598]:
+              - generic [ref=e599]: 09:05 AM
+              - button [ref=e601]:
+                - img [ref=e602]
+              - button [ref=e604]:
+                - img [ref=e605]
+              - button [ref=e607]:
+                - img [ref=e608]
+              - button [ref=e610]:
+                - img [ref=e611]
+              - button [ref=e613]:
+                - img [ref=e614]
+            - generic [ref=e615]:
+              - generic [ref=e616]: 09:20 AM
+              - button [ref=e618]:
+                - img [ref=e619]
+              - button [ref=e621]:
+                - img [ref=e622]
+              - button [ref=e624]:
+                - img [ref=e625]
+              - button [ref=e627]:
+                - img [ref=e628]
+              - button [ref=e630]:
+                - img [ref=e631]
+            - generic [ref=e632]:
+              - generic [ref=e633]: 09:35 AM
+              - button [ref=e635]:
+                - img [ref=e636]
+              - button [ref=e638]:
+                - img [ref=e639]
+              - button [ref=e641]:
+                - img [ref=e642]
+              - button [ref=e644]:
+                - img [ref=e645]
+              - button [ref=e647]:
+                - img [ref=e648]
+            - generic [ref=e649]:
+              - generic [ref=e650]: 09:50 AM
+              - button [ref=e652]:
+                - img [ref=e653]
+              - button [ref=e655]:
+                - img [ref=e656]
+              - button [ref=e658]:
+                - img [ref=e659]
+              - button [ref=e661]:
+                - img [ref=e662]
+              - button [ref=e664]:
+                - img [ref=e665]
+            - generic [ref=e666]:
+              - generic [ref=e667]: 10:05 AM
+              - button [ref=e669]:
+                - img [ref=e670]
+              - button [ref=e672]:
+                - img [ref=e673]
+              - button [ref=e675]:
+                - img [ref=e676]
+              - button [ref=e678]:
+                - img [ref=e679]
+              - button [ref=e681]:
+                - img [ref=e682]
+            - generic [ref=e683]:
+              - generic [ref=e684]: 10:30 AM
+              - button [ref=e686]:
+                - img [ref=e687]
+              - button [ref=e689]:
+                - img [ref=e690]
+              - button [ref=e692]:
+                - img [ref=e693]
+              - button [ref=e695]:
+                - img [ref=e696]
+              - button [ref=e698]:
+                - img [ref=e699]
+            - generic [ref=e700]:
+              - generic [ref=e701]: 11:00 AM
+              - button [ref=e703]:
+                - img [ref=e704]
+              - button [ref=e706]:
+                - img [ref=e707]
+              - button [ref=e709]:
+                - img [ref=e710]
+              - button [ref=e712]:
+                - img [ref=e713]
+              - button [ref=e715]:
+                - img [ref=e716]
+            - generic [ref=e717]:
+              - generic [ref=e718]: 11:30 AM
+              - button [ref=e720]:
+                - img [ref=e721]
+              - button [ref=e723]:
+                - img [ref=e724]
+              - button [ref=e726]:
+                - img [ref=e727]
+              - button [ref=e729]:
+                - img [ref=e730]
+              - button [ref=e732]:
+                - img [ref=e733]
+            - generic [ref=e734]:
+              - generic [ref=e735]: 12:00 PM
+              - button [ref=e737]:
+                - img [ref=e738]
+              - button [ref=e740]:
+                - img [ref=e741]
+              - button [ref=e743]:
+                - img [ref=e744]
+              - button [ref=e746]:
+                - img [ref=e747]
+              - button [ref=e749]:
+                - img [ref=e750]
+            - generic [ref=e751]:
+              - generic [ref=e752]: 01:00 PM
+              - button [ref=e754]:
+                - img [ref=e755]
+              - button [ref=e757]:
+                - img [ref=e758]
+              - button [ref=e760]:
+                - img [ref=e761]
+              - button [ref=e763]:
+                - img [ref=e764]
+              - button [ref=e766]:
+                - img [ref=e767]
+            - generic [ref=e768]:
+              - generic [ref=e769]: 01:30 PM
+              - button [ref=e771]:
+                - img [ref=e772]
+              - button [ref=e774]:
+                - img [ref=e775]
+              - button [ref=e777]:
+                - img [ref=e778]
+              - button [ref=e780]:
+                - img [ref=e781]
+              - button [ref=e783]:
+                - img [ref=e784]
+            - generic [ref=e785]:
+              - generic [ref=e786]: 02:00 PM
+              - button [ref=e788]:
+                - img [ref=e789]
+              - button [ref=e791]:
+                - img [ref=e792]
+              - button [ref=e794]:
+                - img [ref=e795]
+              - button [ref=e797]:
+                - img [ref=e798]
+              - button [ref=e800]:
+                - img [ref=e801]
+            - generic [ref=e802]:
+              - generic [ref=e803]: 02:30 PM
+              - button [ref=e805]:
+                - img [ref=e806]
+              - button [ref=e808]:
+                - img [ref=e809]
+              - button [ref=e811]:
+                - img [ref=e812]
+              - button [ref=e814]:
+                - img [ref=e815]
+              - button [ref=e817]:
+                - img [ref=e818]
+            - generic [ref=e819]:
+              - generic [ref=e820]: 02:50 PM
+              - button [ref=e822]:
+                - img [ref=e823]
+              - button [ref=e825]:
+                - img [ref=e826]
+              - button [ref=e828]:
+                - img [ref=e829]
+              - button [ref=e831]:
+                - img [ref=e832]
+              - button [ref=e834]:
+                - img [ref=e835]
+            - generic [ref=e836]:
+              - generic [ref=e837]: 03:10 PM
+              - button [ref=e839]:
+                - img [ref=e840]
+              - button [ref=e842]:
+                - img [ref=e843]
+              - button [ref=e845]:
+                - img [ref=e846]
+              - button [ref=e848]:
+                - img [ref=e849]
+              - button [ref=e851]:
+                - img [ref=e852]
+            - generic [ref=e853]:
+              - generic [ref=e854]: 03:30 PM
+              - button [ref=e856]:
+                - img [ref=e857]
+              - button [ref=e859]:
+                - img [ref=e860]
+              - button [ref=e862]:
+                - img [ref=e863]
+              - button [ref=e865]:
+                - img [ref=e866]
+              - button [ref=e868]:
+                - img [ref=e869]
+            - generic [ref=e870]:
+              - generic [ref=e871]: 04:00 PM
+              - button [ref=e873]:
+                - img [ref=e874]
+              - button [ref=e876]:
+                - img [ref=e877]
+              - button [ref=e879]:
+                - img [ref=e880]
+              - button [ref=e882]:
+                - img [ref=e883]
+              - button [ref=e885]:
+                - img [ref=e886]
+            - generic [ref=e887]:
+              - generic [ref=e888]: 04:30 PM
+              - button [ref=e890]:
+                - img [ref=e891]
+              - button [ref=e893]:
+                - img [ref=e894]
+              - button [ref=e896]:
+                - img [ref=e897]
+              - button [ref=e899]:
+                - img [ref=e900]
+              - button [ref=e902]:
+                - img [ref=e903]
+        - complementary [ref=e904]:
+          - heading "Distribution Targets" [level=2] [ref=e905]
+          - generic [ref=e906]:
+            - generic [ref=e907]:
+              - heading "Community Mix" [level=3] [ref=e908]
+              - generic [ref=e909]:
+                - generic [ref=e910]:
+                  - generic [ref=e911]:
+                    - img [ref=e912]
+                    - generic [ref=e916]: Returning Speakers
+                  - generic [ref=e917]: "0"
+                - generic [ref=e918]:
+                  - generic [ref=e919]:
+                    - img [ref=e920]
+                    - generic [ref=e924]: First-time Speakers
+                  - generic [ref=e925]: "0"
+                - generic [ref=e926]:
+                  - generic [ref=e927]:
+                    - img [ref=e928]
+                    - generic [ref=e930]: Local (NY) Speakers
+                  - generic [ref=e931]: "0"
+                - generic [ref=e932]:
+                  - generic [ref=e933]:
+                    - img [ref=e934]
+                    - generic [ref=e936]: CNCF Ambassadors
+                  - generic [ref=e937]: "0"
+            - generic [ref=e938]:
+              - heading "Type Target" [level=3] [ref=e939]
+              - generic [ref=e941]:
+                - generic [ref=e942]: Keynote Session
+                - generic [ref=e943]: 0 / 4
+              - generic [ref=e946]:
+                - generic [ref=e947]: Sponsored Keynote
+                - generic [ref=e948]: 0 / 3
+              - generic [ref=e951]:
+                - generic [ref=e952]: Session
+                - generic [ref=e953]: 0 / 12
+              - generic [ref=e956]:
+                - generic [ref=e957]: Roundtable
+                - generic [ref=e958]: 0 / 12
+              - generic [ref=e961]:
+                - generic [ref=e962]: Sponsored Session
+                - generic [ref=e963]: 0 / 6
+              - generic [ref=e966]:
+                - generic [ref=e967]: Lightning Talk
+                - generic [ref=e968]: 0 / 9
+              - generic [ref=e971]:
+                - generic [ref=e972]: Panel
+                - generic [ref=e973]: 0 / 2
+              - generic [ref=e976]:
+                - generic [ref=e977]: Breaks
+                - generic [ref=e978]: 0 / 5
+              - generic [ref=e981]:
+                - generic [ref=e982]: Workshop
+                - generic [ref=e983]: 0 / 0
+            - generic [ref=e985]:
+              - heading "Adjust Targets" [level=3] [ref=e986]
+              - generic [ref=e987]:
+                - generic [ref=e988]:
+                  - generic [ref=e989]:
+                    - generic [ref=e990]: Diversity Goal
+                    - generic [ref=e991]: 45%
+                  - slider [ref=e992] [cursor=pointer]: "45"
+                - generic [ref=e993]:
+                  - generic [ref=e994]:
+                    - generic [ref=e995]: Local Speaker %
+                    - generic [ref=e996]: 20%
+                  - slider [ref=e997] [cursor=pointer]: "20"
+    - generic [ref=e1000]:
+      - generic [ref=e1001]:
+        - heading "Assign Session" [level=2] [ref=e1002]
+        - button [ref=e1003]:
+          - img [ref=e1004]
+      - generic [ref=e1007]:
+        - generic [ref=e1008]:
+          - 'heading "Platform Engineering for AI Agents: Secure Claude Code on Kubernetes with KRO" [level=4] [ref=e1009]'
+          - generic [ref=e1010]:
+            - generic [ref=e1011]: Session
+            - generic [ref=e1012]: LOCAL
+          - generic [ref=e1013]:
+            - generic [ref=e1014] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1015]
+              - generic [ref=e1016]: CoC agreement
+            - button "Assign" [disabled] [ref=e1017]
+        - generic [ref=e1018]:
+          - heading "Tuning the OpenTelemetry Collector Engine for Scale" [level=4] [ref=e1019]
+          - generic [ref=e1020]:
+            - generic [ref=e1021]: Session
+            - generic [ref=e1022]: RETURNING
+          - generic [ref=e1023]:
+            - generic [ref=e1024] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1025]
+              - generic [ref=e1026]: CoC agreement
+            - button "Assign" [disabled] [ref=e1027]
+        - generic [ref=e1028]:
+          - 'heading "Before You Migrate: Five Surprising Ingress-NGINX Behaviors You Need to Know" [level=4] [ref=e1029]'
+          - generic [ref=e1031]: Session
+          - generic [ref=e1032]:
+            - generic [ref=e1033] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1034]
+              - generic [ref=e1035]: CoC agreement
+            - button "Assign" [disabled] [ref=e1036]
+        - generic [ref=e1037]:
+          - 'heading "Building an AI Inference Gateway on Kubernetes: Model Routing, Rate Limiting & Cost Control" [level=4] [ref=e1038]'
+          - generic [ref=e1040]: Session
+          - generic [ref=e1041]:
+            - generic [ref=e1042] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1043]
+              - generic [ref=e1044]: CoC agreement
+            - button "Assign" [disabled] [ref=e1045]
+        - generic [ref=e1046]:
+          - 'heading "Uncovered: The Hard Truth About OpenTelemetry''s Vendor Neutrality" [level=4] [ref=e1047]'
+          - generic [ref=e1049]: Lightning Talk
+          - generic [ref=e1050]:
+            - generic [ref=e1051] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1052]
+              - generic [ref=e1053]: CoC agreement
+            - button "Assign" [disabled] [ref=e1054]
+        - generic [ref=e1055]:
+          - 'heading "Disaggregated LLM Serving: A Kubernetes-Native Approach to Meeting AI SLOs" [level=4] [ref=e1056]'
+          - generic [ref=e1058]: Session
+          - generic [ref=e1059]:
+            - generic [ref=e1060] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1061]
+              - generic [ref=e1062]: CoC agreement
+            - button "Assign" [disabled] [ref=e1063]
+        - generic [ref=e1064]:
+          - 'heading "eBPF Meets the GPU: The Future of AI Infrastructure Observability" [level=4] [ref=e1065]'
+          - generic [ref=e1067]: Session
+          - generic [ref=e1068]:
+            - generic [ref=e1069] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1070]
+              - generic [ref=e1071]: CoC agreement
+            - button "Assign" [disabled] [ref=e1072]
+        - generic [ref=e1073]:
+          - 'heading "When Your Kubernetes Ops Agent Goes Rogue: Blast Radius, Prompt Injection, and Isolation" [level=4] [ref=e1074]'
+          - generic [ref=e1076]: Session
+          - generic [ref=e1077]:
+            - generic [ref=e1078] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1079]
+              - generic [ref=e1080]: CoC agreement
+            - button "Assign" [disabled] [ref=e1081]
+        - generic [ref=e1082]:
+          - 'heading "The Sixth Sense: Finding “Dead” Metrics and Silent Alerts in Your Monitoring" [level=4] [ref=e1083]'
+          - generic [ref=e1085]: Session
+          - generic [ref=e1086]:
+            - generic [ref=e1087] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1088]
+              - generic [ref=e1089]: CoC agreement
+            - button "Assign" [disabled] [ref=e1090]
+        - generic [ref=e1091]:
+          - heading "Are You an Asset… or a Liability?" [level=4] [ref=e1092]
+          - generic [ref=e1093]:
+            - generic [ref=e1094]: Session
+            - generic [ref=e1095]: RETURNING
+          - generic [ref=e1096]:
+            - generic [ref=e1097] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1098]
+              - generic [ref=e1099]: CoC agreement
+            - button "Assign" [disabled] [ref=e1100]
+        - generic [ref=e1101]:
+          - 'heading "Platform Engineering Starts at the Node: The Power of Immutable Operating Systems" [level=4] [ref=e1102]'
+          - generic [ref=e1103]:
+            - generic [ref=e1104]: Roundtable
+            - generic [ref=e1105]: RETURNING
+          - generic [ref=e1106]:
+            - generic [ref=e1107] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1108]
+              - generic [ref=e1109]: CoC agreement
+            - button "Assign" [disabled] [ref=e1110]
+        - generic [ref=e1111]:
+          - heading "Kernel fundamentals for the Kubernetes User" [level=4] [ref=e1112]
+          - generic [ref=e1113]:
+            - generic [ref=e1114]: Session
+            - generic [ref=e1115]: RETURNING
+          - generic [ref=e1116]:
+            - generic [ref=e1117] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1118]
+              - generic [ref=e1119]: CoC agreement
+            - button "Assign" [disabled] [ref=e1120]
+        - generic [ref=e1121]:
+          - 'heading "The Spec Is the Skill: Why CLAUDE.md and agents.md Are the New Architecture Artifacts" [level=4] [ref=e1122]'
+          - generic [ref=e1123]:
+            - generic [ref=e1124]: Session
+            - generic [ref=e1125]: RETURNING
+          - generic [ref=e1126]:
+            - generic [ref=e1127] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1128]
+              - generic [ref=e1129]: CoC agreement
+            - button "Assign" [disabled] [ref=e1130]
+        - generic [ref=e1131]:
+          - 'heading "Platform Engineering Without the Cloud: Lessons from On-Premises at Scale" [level=4] [ref=e1132]'
+          - generic [ref=e1133]:
+            - generic [ref=e1134]: Session
+            - generic [ref=e1135]: LOCAL
+          - generic [ref=e1136]:
+            - generic [ref=e1137] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1138]
+              - generic [ref=e1139]: CoC agreement
+            - button "Assign" [disabled] [ref=e1140]
+        - generic [ref=e1141]:
+          - heading "Telemetry That Matters" [level=4] [ref=e1142]
+          - generic [ref=e1144]: Panel
+          - generic [ref=e1145]:
+            - generic [ref=e1146] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1147]
+              - generic [ref=e1148]: CoC agreement
+            - button "Assign" [disabled] [ref=e1149]
+        - generic [ref=e1150]:
+          - heading "Your IDP Is 80% of the Agent Governance Layer You Need" [level=4] [ref=e1151]
+          - generic [ref=e1153]: Session
+          - generic [ref=e1154]:
+            - generic [ref=e1155] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1156]
+              - generic [ref=e1157]: CoC agreement
+            - button "Assign" [disabled] [ref=e1158]
+        - generic [ref=e1159]:
+          - heading "AI Agents Without a Harness Are Your Next Incident" [level=4] [ref=e1160]
+          - generic [ref=e1161]:
+            - generic [ref=e1162]: Session
+            - generic [ref=e1163]: RETURNING
+          - generic [ref=e1164]:
+            - generic [ref=e1165] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1166]
+              - generic [ref=e1167]: CoC agreement
+            - button "Assign" [disabled] [ref=e1168]
+        - generic [ref=e1169]:
+          - 'heading "Transparent by Design: Shipping Artifacts and Evidence for Supply Chain Security" [level=4] [ref=e1170]'
+          - generic [ref=e1172]: Session
+          - generic [ref=e1173]:
+            - generic [ref=e1174] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1175]
+              - generic [ref=e1176]: CoC agreement
+            - button "Assign" [disabled] [ref=e1177]
+        - generic [ref=e1178]:
+          - 'heading "You Know I''m BMad: How Structured AI Development Beat Vibe Coding at Its Own Game" [level=4] [ref=e1179]'
+          - generic [ref=e1180]:
+            - generic [ref=e1181]: Session
+            - generic [ref=e1182]: RETURNING
+          - generic [ref=e1183]:
+            - generic [ref=e1184] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1185]
+              - generic [ref=e1186]: CoC agreement
+            - button "Assign" [disabled] [ref=e1187]
+        - generic [ref=e1188]:
+          - heading "Fast-Starting and More Secure Container Images and AI Artifacts" [level=4] [ref=e1189]
+          - generic [ref=e1190]:
+            - generic [ref=e1191]: Session
+            - generic [ref=e1192]: LOCAL
+          - generic [ref=e1193]:
+            - generic [ref=e1194] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1195]
+              - generic [ref=e1196]: CoC agreement
+            - button "Assign" [disabled] [ref=e1197]
+        - generic [ref=e1198]:
+          - 'heading "Staying in Sync: Managing Upgrades in OpenTofu and Terraform Modules" [level=4] [ref=e1199]'
+          - generic [ref=e1200]:
+            - generic [ref=e1201]: Lightning Talk
+            - generic [ref=e1202]: RETURNING
+          - generic [ref=e1203]:
+            - generic [ref=e1204] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1205]
+              - generic [ref=e1206]: CoC agreement
+            - button "Assign" [disabled] [ref=e1207]
+        - generic [ref=e1208]:
+          - 'heading "Observability in the Matrix: Choosing the Right AI Agent to Escape the Chaos" [level=4] [ref=e1209]'
+          - generic [ref=e1210]:
+            - generic [ref=e1211]: Session
+            - generic [ref=e1212]: RETURNING
+          - generic [ref=e1213]:
+            - generic [ref=e1214] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1215]
+              - generic [ref=e1216]: CoC agreement
+            - button "Assign" [disabled] [ref=e1217]
+        - generic [ref=e1218]:
+          - 'heading "Code, Secure, Deploy: GenAI’s Magic for Kubernetes Security" [level=4] [ref=e1219]'
+          - generic [ref=e1220]:
+            - generic [ref=e1221]: Lightning Talk
+            - generic [ref=e1222]: LOCAL
+          - generic [ref=e1223]:
+            - generic [ref=e1224] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1225]
+              - generic [ref=e1226]: CoC agreement
+            - button "Assign" [disabled] [ref=e1227]
+        - generic [ref=e1228]:
+          - heading "Your Platform Adoption Rate Is a Security Metric. You Just Didn't Know It" [level=4] [ref=e1229]
+          - generic [ref=e1231]: Session
+          - generic [ref=e1232]:
+            - generic [ref=e1233] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1234]
+              - generic [ref=e1235]: CoC agreement
+            - button "Assign" [disabled] [ref=e1236]
+        - generic [ref=e1237]:
+          - 'heading "Gateway API in Practice: From Ingress Controllers to Kubernetes-Native Gateways" [level=4] [ref=e1238]'
+          - generic [ref=e1240]: Session
+          - generic [ref=e1241]:
+            - generic [ref=e1242] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1243]
+              - generic [ref=e1244]: CoC agreement
+            - button "Assign" [disabled] [ref=e1245]
+        - generic [ref=e1246]:
+          - heading "Your GPUs Don't Clear Memory Between Jobs (And What That Means for Your AI Platform)" [level=4] [ref=e1247]
+          - generic [ref=e1249]: Session
+          - generic [ref=e1250]:
+            - generic [ref=e1251] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1252]
+              - generic [ref=e1253]: CoC agreement
+            - button "Assign" [disabled] [ref=e1254]
+        - generic [ref=e1255]:
+          - 'heading "The Road Less Traveled in Cloud Native: Getting Involved Beyond Code" [level=4] [ref=e1256]'
+          - generic [ref=e1257]:
+            - generic [ref=e1258]: Roundtable
+            - generic [ref=e1259]: RETURNING
+          - generic [ref=e1260]:
+            - generic [ref=e1261] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1262]
+              - generic [ref=e1263]: CoC agreement
+            - button "Assign" [disabled] [ref=e1264]
+        - generic [ref=e1265]:
+          - 'heading "Build an IDP, Then Break It with an Agent: A Live Governance Stress Test" [level=4] [ref=e1266]'
+          - generic [ref=e1268]: Session
+          - generic [ref=e1269]:
+            - generic [ref=e1270] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1271]
+              - generic [ref=e1272]: CoC agreement
+            - button "Assign" [disabled] [ref=e1273]
+        - generic [ref=e1274]:
+          - heading "Life of a Packet in Istio Ambient" [level=4] [ref=e1275]
+          - generic [ref=e1277]: Session
+          - generic [ref=e1278]:
+            - generic [ref=e1279] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1280]
+              - generic [ref=e1281]: CoC agreement
+            - button "Assign" [disabled] [ref=e1282]
+        - generic [ref=e1283]:
+          - 'heading "Patch Me If You Can: What CVEs Reveal About OSS & CNCF Security Hygiene" [level=4] [ref=e1284]'
+          - generic [ref=e1286]: Session
+          - generic [ref=e1287]:
+            - generic [ref=e1288] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1289]
+              - generic [ref=e1290]: CoC agreement
+            - button "Assign" [disabled] [ref=e1291]
+        - generic [ref=e1292]:
+          - 'heading "From Runbooks to Self-Organized Clusters: AI Agents in Platform Engineering" [level=4] [ref=e1293]'
+          - generic [ref=e1294]:
+            - generic [ref=e1295]: Session
+            - generic [ref=e1296]: RETURNING
+          - generic [ref=e1297]:
+            - generic [ref=e1298] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1299]
+              - generic [ref=e1300]: CoC agreement
+            - button "Assign" [disabled] [ref=e1301]
+        - generic [ref=e1302]:
+          - 'heading "Assume Breach: Mapping the OWASP Kubernetes Top Ten to Containment, Not Just Prevention" [level=4] [ref=e1303]'
+          - generic [ref=e1305]: Session
+          - generic [ref=e1306]:
+            - generic [ref=e1307] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1308]
+              - generic [ref=e1309]: CoC agreement
+            - button "Assign" [disabled] [ref=e1310]
+        - generic [ref=e1311]:
+          - 'heading "When Domains Collide: AI, Security & FinOps Inside the Platform Engineering Stack" [level=4] [ref=e1312]'
+          - generic [ref=e1313]:
+            - generic [ref=e1314]: Panel
+            - generic [ref=e1315]: RETURNING
+          - generic [ref=e1316]:
+            - generic [ref=e1317] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1318]
+              - generic [ref=e1319]: CoC agreement
+            - button "Assign" [disabled] [ref=e1320]
+        - generic [ref=e1321]:
+          - heading "Measuring the Stages of Open Source Adoption" [level=4] [ref=e1322]
+          - generic [ref=e1324]: Session
+          - generic [ref=e1325]:
+            - generic [ref=e1326] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1327]
+              - generic [ref=e1328]: CoC agreement
+            - button "Assign" [disabled] [ref=e1329]
+        - generic [ref=e1330]:
+          - 'heading "Vibe Coding a Backport: Deep Dive into Backported Patch Generation" [level=4] [ref=e1331]'
+          - generic [ref=e1332]:
+            - generic [ref=e1333]: Session
+            - generic [ref=e1334]: RETURNING
+          - generic [ref=e1335]:
+            - generic [ref=e1336] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1337]
+              - generic [ref=e1338]: CoC agreement
+            - button "Assign" [disabled] [ref=e1339]
+        - generic [ref=e1340]:
+          - 'heading "The Legend of Config: Breath of the Cluster" [level=4] [ref=e1341]'
+          - generic [ref=e1342]:
+            - generic [ref=e1343]: Session
+            - generic [ref=e1344]: RETURNING
+          - generic [ref=e1345]:
+            - generic [ref=e1346] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1347]
+              - generic [ref=e1348]: CoC agreement
+            - button "Assign" [disabled] [ref=e1349]
+        - generic [ref=e1350]:
+          - 'heading "From Hype to Production: CNCF-Native LLMOps with Kubeflow, KServe, LangChain & LangSmith" [level=4] [ref=e1351]'
+          - generic [ref=e1352]:
+            - generic [ref=e1353]: Session
+            - generic [ref=e1354]: LOCAL
+          - generic [ref=e1355]:
+            - generic [ref=e1356] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1357]
+              - generic [ref=e1358]: CoC agreement
+            - button "Assign" [disabled] [ref=e1359]
+        - generic [ref=e1360]:
+          - heading "Evolving with the Open Source GenAI Ecosystem" [level=4] [ref=e1361]
+          - generic [ref=e1363]: Session
+          - generic [ref=e1364]:
+            - generic [ref=e1365] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1366]
+              - generic [ref=e1367]: CoC agreement
+            - button "Assign" [disabled] [ref=e1368]
+        - generic [ref=e1369]:
+          - heading "The Business Case for GitOps" [level=4] [ref=e1370]
+          - generic [ref=e1372]: Session
+          - generic [ref=e1373]:
+            - generic [ref=e1374] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1375]
+              - generic [ref=e1376]: CoC agreement
+            - button "Assign" [disabled] [ref=e1377]
+        - generic [ref=e1378]:
+          - 'heading "agentctl: kubectl for Your AI Agents and MCP Servers" [level=4] [ref=e1379]'
+          - generic [ref=e1381]: Session
+          - generic [ref=e1382]:
+            - generic [ref=e1383] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1384]
+              - generic [ref=e1385]: CoC agreement
+            - button "Assign" [disabled] [ref=e1386]
+        - generic [ref=e1387]:
+          - heading "Trace Collector Dropped my Error Span -- Here's How DRA Could Have Saved It" [level=4] [ref=e1388]
+          - generic [ref=e1390]: Session
+          - generic [ref=e1391]:
+            - generic [ref=e1392] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1393]
+              - generic [ref=e1394]: CoC agreement
+            - button "Assign" [disabled] [ref=e1395]
+        - generic [ref=e1396]:
+          - 'heading "Platform Engineering in Emerging Markets: Building Developer Platforms with Limited Resources" [level=4] [ref=e1397]'
+          - generic [ref=e1399]: Session
+          - generic [ref=e1400]:
+            - generic [ref=e1401] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1402]
+              - generic [ref=e1403]: CoC agreement
+            - button "Assign" [disabled] [ref=e1404]
+        - generic [ref=e1405]:
+          - 'heading "Untrusted Code & Autonomous Minds: Hardening AI Agent Runtimes on K8s" [level=4] [ref=e1406]'
+          - generic [ref=e1408]: Session
+          - generic [ref=e1409]:
+            - generic [ref=e1410] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1411]
+              - generic [ref=e1412]: CoC agreement
+            - button "Assign" [disabled] [ref=e1413]
+        - generic [ref=e1414]:
+          - 'heading "From Dev Environment to Production Breach: Developer Access into Supply Chain Breaches" [level=4] [ref=e1415]'
+          - generic [ref=e1417]: Session
+          - generic [ref=e1418]:
+            - generic [ref=e1419] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1420]
+              - generic [ref=e1421]: CoC agreement
+            - button "Assign" [disabled] [ref=e1422]
+        - generic [ref=e1423]:
+          - 'heading "Post-Mortem of a Container Breach: Forensics in the Cloud-Native Era" [level=4] [ref=e1424]'
+          - generic [ref=e1426]: Session
+          - generic [ref=e1427]:
+            - generic [ref=e1428] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1429]
+              - generic [ref=e1430]: CoC agreement
+            - button "Assign" [disabled] [ref=e1431]
+        - generic [ref=e1432]:
+          - heading "Making Kubernetes Self-Explaining" [level=4] [ref=e1433]
+          - generic [ref=e1434]:
+            - generic [ref=e1435]: Session
+            - generic [ref=e1436]: RETURNING
+          - generic [ref=e1437]:
+            - generic [ref=e1438] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1439]
+              - generic [ref=e1440]: CoC agreement
+            - button "Assign" [disabled] [ref=e1441]
+        - generic [ref=e1442]:
+          - heading "Scaling AI Agents the Cloud Native Way with Kagent" [level=4] [ref=e1443]
+          - generic [ref=e1445]: Session
+          - generic [ref=e1446]:
+            - generic [ref=e1447] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1448]
+              - generic [ref=e1449]: CoC agreement
+            - button "Assign" [disabled] [ref=e1450]
+        - generic [ref=e1451]:
+          - 'heading "Crossing Planes: Backstage + Crossplane for the Ultimate for Platform Magic" [level=4] [ref=e1452]'
+          - generic [ref=e1453]:
+            - generic [ref=e1454]: Session
+            - generic [ref=e1455]: LOCAL
+          - generic [ref=e1456]:
+            - generic [ref=e1457] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1458]
+              - generic [ref=e1459]: CoC agreement
+            - button "Assign" [disabled] [ref=e1460]
+        - generic [ref=e1461]:
+          - 'heading "Autonomous Kubernetes: Using AI Agents to Self-Heal Your Clusters" [level=4] [ref=e1462]'
+          - generic [ref=e1464]: Session
+          - generic [ref=e1465]:
+            - generic [ref=e1466] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1467]
+              - generic [ref=e1468]: CoC agreement
+            - button "Assign" [disabled] [ref=e1469]
+        - generic [ref=e1470]:
+          - heading "Observability for in-house or Cloud Native Platform via Open Source Tools" [level=4] [ref=e1471]
+          - generic [ref=e1473]: Session
+          - generic [ref=e1474]:
+            - generic [ref=e1475] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1476]
+              - generic [ref=e1477]: CoC agreement
+            - button "Assign" [disabled] [ref=e1478]
+        - generic [ref=e1479]:
+          - 'heading "Agentic Observability Pipelines: Using Agents to Kill the Last Manual Bottleneck" [level=4] [ref=e1480]'
+          - generic [ref=e1481]:
+            - generic [ref=e1482]: Session
+            - generic [ref=e1483]: RETURNING
+            - generic [ref=e1484]: LOCAL
+          - generic [ref=e1485]:
+            - generic [ref=e1486] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1487]
+              - generic [ref=e1488]: CoC agreement
+            - button "Assign" [disabled] [ref=e1489]
+        - generic [ref=e1490]:
+          - 'heading "Solving Secrets Sprawl Takes More Than Security: Why Machine Identity Is Everyone''s Problem" [level=4] [ref=e1491]'
+          - generic [ref=e1493]: Session
+          - generic [ref=e1494]:
+            - generic [ref=e1495] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1496]
+              - generic [ref=e1497]: CoC agreement
+            - button "Assign" [disabled] [ref=e1498]
+        - generic [ref=e1499]:
+          - 'heading "From Apps to Infrastructure: A Cloud-Native GitOps-First Approach" [level=4] [ref=e1500]'
+          - generic [ref=e1502]: Session
+          - generic [ref=e1503]:
+            - generic [ref=e1504] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1505]
+              - generic [ref=e1506]: CoC agreement
+            - button "Assign" [disabled] [ref=e1507]
+        - generic [ref=e1508]:
+          - 'heading "Scalable p99 Observability in Kubernetes: Outcome-Aware Telemetry Without the Cost Explosion" [level=4] [ref=e1509]'
+          - generic [ref=e1511]: Session
+          - generic [ref=e1512]:
+            - generic [ref=e1513] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1514]
+              - generic [ref=e1515]: CoC agreement
+            - button "Assign" [disabled] [ref=e1516]
+        - generic [ref=e1517]:
+          - 'heading "From YAML to Syscalls: Eliminating Improvisation in Security" [level=4] [ref=e1518]'
+          - generic [ref=e1520]: Lightning Talk
+          - generic [ref=e1521]:
+            - generic [ref=e1522] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1523]
+              - generic [ref=e1524]: CoC agreement
+            - button "Assign" [disabled] [ref=e1525]
+        - generic [ref=e1526]:
+          - 'heading "SENTINEL: Observability for the AI That Observes Your Systems" [level=4] [ref=e1527]'
+          - generic [ref=e1529]: Session
+          - generic [ref=e1530]:
+            - generic [ref=e1531] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1532]
+              - generic [ref=e1533]: CoC agreement
+            - button "Assign" [disabled] [ref=e1534]
+        - generic [ref=e1535]:
+          - 'heading "Why Your Kubernetes Cluster Will Fail: Lessons from 1 Million Real-World Incidents" [level=4] [ref=e1536]'
+          - generic [ref=e1538]: Session
+          - generic [ref=e1539]:
+            - generic [ref=e1540] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1541]
+              - generic [ref=e1542]: CoC agreement
+            - button "Assign" [disabled] [ref=e1543]
+        - generic [ref=e1544]:
+          - 'heading "AI Can''t Teach You Jiu-Jitsu: Developing Your Craft in the Age of AI" [level=4] [ref=e1545]'
+          - generic [ref=e1547]: Keynote Session
+          - generic [ref=e1548]:
+            - generic [ref=e1549] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1550]
+              - generic [ref=e1551]: CoC agreement
+            - button "Assign" [disabled] [ref=e1552]
+        - generic [ref=e1553]:
+          - 'heading "OpenClaw, NanoClaw, *Claw: What Platform Engineers Need to Claw Now!" [level=4] [ref=e1554]'
+          - generic [ref=e1556]: Session
+          - generic [ref=e1557]:
+            - generic [ref=e1558] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1559]
+              - generic [ref=e1560]: CoC agreement
+            - button "Assign" [disabled] [ref=e1561]
+        - generic [ref=e1562]:
+          - 'heading "Zero Trust for APIs: From Edge to Mesh with Istio" [level=4] [ref=e1563]'
+          - generic [ref=e1565]: Session
+          - generic [ref=e1566]:
+            - generic [ref=e1567] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1568]
+              - generic [ref=e1569]: CoC agreement
+            - button "Assign" [disabled] [ref=e1570]
+        - generic [ref=e1571]:
+          - 'heading "State-Aware Load Balancing in Kubernetes: Reducing p99 Tail Latency at Scale" [level=4] [ref=e1572]'
+          - generic [ref=e1574]: Session
+          - generic [ref=e1575]:
+            - generic [ref=e1576] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1577]
+              - generic [ref=e1578]: CoC agreement
+            - button "Assign" [disabled] [ref=e1579]
+        - generic [ref=e1580]:
+          - heading "How Secure is Your Base Image? A Live Security Test of Popular Linux Containers" [level=4] [ref=e1581]
+          - generic [ref=e1583]: Session
+          - generic [ref=e1584]:
+            - generic [ref=e1585] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1586]
+              - generic [ref=e1587]: CoC agreement
+            - button "Assign" [disabled] [ref=e1588]
+        - generic [ref=e1589]:
+          - heading "Why AI Readiness is a Platform Engineering Problem" [level=4] [ref=e1590]
+          - generic [ref=e1592]: Session
+          - generic [ref=e1593]:
+            - generic [ref=e1594] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1595]
+              - generic [ref=e1596]: CoC agreement
+            - button "Assign" [disabled] [ref=e1597]
+        - generic [ref=e1598]:
+          - 'heading "Don''t Panic: It''s Not Just You - LLM Trace Sampling Doesn''t Work" [level=4] [ref=e1599]'
+          - generic [ref=e1600]:
+            - generic [ref=e1601]: Session
+            - generic [ref=e1602]: RETURNING
+            - generic [ref=e1603]: LOCAL
+          - generic [ref=e1604]:
+            - generic [ref=e1605] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1606]
+              - generic [ref=e1607]: CoC agreement
+            - button "Assign" [disabled] [ref=e1608]
+        - generic [ref=e1609]:
+          - heading "A Practical Guide to Running LLMs on Kubernetes" [level=4] [ref=e1610]
+          - generic [ref=e1612]: Session
+          - generic [ref=e1613]:
+            - generic [ref=e1614] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1615]
+              - generic [ref=e1616]: CoC agreement
+            - button "Assign" [disabled] [ref=e1617]
+        - generic [ref=e1618]:
+          - 'heading "Zero-Downtime Telemetry: Hot Reloading OpenTelemetry Collector Pipelines" [level=4] [ref=e1619]'
+          - generic [ref=e1621]: Session
+          - generic [ref=e1622]:
+            - generic [ref=e1623] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1624]
+              - generic [ref=e1625]: CoC agreement
+            - button "Assign" [disabled] [ref=e1626]
+        - generic [ref=e1627]:
+          - 'heading "Ingress-Nginx: The Day After" [level=4] [ref=e1628]'
+          - generic [ref=e1630]: Session
+          - generic [ref=e1631]:
+            - generic [ref=e1632] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1633]
+              - generic [ref=e1634]: CoC agreement
+            - button "Assign" [disabled] [ref=e1635]
+        - generic [ref=e1636]:
+          - 'heading "Fast, Smart, and Harmless: Building an AI SRE That Debugs K8s Without Breaking Production" [level=4] [ref=e1637]'
+          - generic [ref=e1639]: Session
+          - generic [ref=e1640]:
+            - generic [ref=e1641] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1642]
+              - generic [ref=e1643]: CoC agreement
+            - button "Assign" [disabled] [ref=e1644]
+        - generic [ref=e1645]:
+          - 'heading "Testing the Testers: Regression Testing for K8s-Driven Agentic Systems" [level=4] [ref=e1646]'
+          - generic [ref=e1648]: Session
+          - generic [ref=e1649]:
+            - generic [ref=e1650] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1651]
+              - generic [ref=e1652]: CoC agreement
+            - button "Assign" [disabled] [ref=e1653]
+        - generic [ref=e1654]:
+          - heading "Your Platform Enforces the Rules — But Does It Help You Follow Them?" [level=4] [ref=e1655]
+          - generic [ref=e1657]: Session
+          - generic [ref=e1658]:
+            - generic [ref=e1659] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1660]
+              - generic [ref=e1661]: CoC agreement
+            - button "Assign" [disabled] [ref=e1662]
+        - generic [ref=e1663]:
+          - 'heading "Self-Optimizing Kubernetes: AI Agents for Karpenter at 1000+ Node Scale" [level=4] [ref=e1664]'
+          - generic [ref=e1666]: Lightning Talk
+          - generic [ref=e1667]:
+            - generic [ref=e1668] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1669]
+              - generic [ref=e1670]: CoC agreement
+            - button "Assign" [disabled] [ref=e1671]
+        - generic [ref=e1672]:
+          - 'heading "The Full Picture: Visualizing Service \"Fullness\" to Rethink Saturation Prevention" [level=4] [ref=e1673]'
+          - generic [ref=e1675]: Session
+          - generic [ref=e1676]:
+            - generic [ref=e1677] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1678]
+              - generic [ref=e1679]: CoC agreement
+            - button "Assign" [disabled] [ref=e1680]
+        - generic [ref=e1681]:
+          - 'heading "Composable Kubernetes: Rethinking How We Build, Secure, and Scale Systems" [level=4] [ref=e1682]'
+          - generic [ref=e1684]: Session
+          - generic [ref=e1685]:
+            - generic [ref=e1686] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1687]
+              - generic [ref=e1688]: CoC agreement
+            - button "Assign" [disabled] [ref=e1689]
+        - generic [ref=e1690]:
+          - heading "Your Secrets Pipeline Assumes IRSA - Ours Can't" [level=4] [ref=e1691]
+          - generic [ref=e1693]: Session
+          - generic [ref=e1694]:
+            - generic [ref=e1695] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1696]
+              - generic [ref=e1697]: CoC agreement
+            - button "Assign" [disabled] [ref=e1698]
+        - generic [ref=e1699]:
+          - 'heading "Breaking the Hardware Lab: Scalable, Cost-Efficient Digital Twins for Cloud-Native Storage" [level=4] [ref=e1700]'
+          - generic [ref=e1702]: Lightning Talk
+          - generic [ref=e1703]:
+            - generic [ref=e1704] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1705]
+              - generic [ref=e1706]: CoC agreement
+            - button "Assign" [disabled] [ref=e1707]
+        - generic [ref=e1708]:
+          - 'heading "Choosing the Right Storage for LLM Training on K8s: A Framework for Large-Scale Clusters" [level=4] [ref=e1709]'
+          - generic [ref=e1711]: Session
+          - generic [ref=e1712]:
+            - generic [ref=e1713] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1714]
+              - generic [ref=e1715]: CoC agreement
+            - button "Assign" [disabled] [ref=e1716]
+        - generic [ref=e1717]:
+          - heading "Unlocking CI Performance in the Age of Agentic Development" [level=4] [ref=e1718]
+          - generic [ref=e1719]:
+            - generic [ref=e1720]: Session
+            - generic [ref=e1721]: RETURNING
+          - generic [ref=e1722]:
+            - generic [ref=e1723] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1724]
+              - generic [ref=e1725]: CoC agreement
+            - button "Assign" [disabled] [ref=e1726]
+        - generic [ref=e1727]:
+          - heading "How We Achieved a 40x Speedup with Custom Codegen for OTTL" [level=4] [ref=e1728]
+          - generic [ref=e1730]: Session
+          - generic [ref=e1731]:
+            - generic [ref=e1732] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1733]
+              - generic [ref=e1734]: CoC agreement
+            - button "Assign" [disabled] [ref=e1735]
+        - generic [ref=e1736]:
+          - heading "From LLMs to Agentic Systems in Kubernetes" [level=4] [ref=e1737]
+          - generic [ref=e1739]: Session
+          - generic [ref=e1740]:
+            - generic [ref=e1741] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1742]
+              - generic [ref=e1743]: CoC agreement
+            - button "Assign" [disabled] [ref=e1744]
+        - generic [ref=e1745]:
+          - 'heading "KubeAIOps: Design Patterns and Strategies for AI-Driven Application Management on Kubernetes" [level=4] [ref=e1746]'
+          - generic [ref=e1747]:
+            - generic [ref=e1748]: Session
+            - generic [ref=e1749]: RETURNING
+          - generic [ref=e1750]:
+            - generic [ref=e1751] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1752]
+              - generic [ref=e1753]: CoC agreement
+            - button "Assign" [disabled] [ref=e1754]
+        - generic [ref=e1755]:
+          - heading "Observing Kubernetes Policies with Kyverno and VictoriaMetrics" [level=4] [ref=e1756]
+          - generic [ref=e1758]: Session
+          - generic [ref=e1759]:
+            - generic [ref=e1760] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1761]
+              - generic [ref=e1762]: CoC agreement
+            - button "Assign" [disabled] [ref=e1763]
+        - generic [ref=e1764]:
+          - heading "Introduction to TAG Infrastructure" [level=4] [ref=e1765]
+          - generic [ref=e1767]: Lightning Talk
+          - generic [ref=e1768]:
+            - generic [ref=e1769] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1770]
+              - generic [ref=e1771]: CoC agreement
+            - button "Assign" [disabled] [ref=e1772]
+        - generic [ref=e1773]:
+          - 'heading "You Can’t Vibe Your Way to Production: Why Compliance is the New DevEx" [level=4] [ref=e1774]'
+          - generic [ref=e1776]: Session
+          - generic [ref=e1777]:
+            - generic [ref=e1778] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1779]
+              - generic [ref=e1780]: CoC agreement
+            - button "Assign" [disabled] [ref=e1781]
+        - generic [ref=e1782]:
+          - heading "Multi-Arch VM deployment options with KubeVirt + CDI" [level=4] [ref=e1783]
+          - generic [ref=e1784]:
+            - generic [ref=e1785]: Session
+            - generic [ref=e1786]: LOCAL
+          - generic [ref=e1787]:
+            - generic [ref=e1788] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1789]
+              - generic [ref=e1790]: CoC agreement
+            - button "Assign" [disabled] [ref=e1791]
+        - generic [ref=e1792]:
+          - heading "Tracing the Internals of a Cloud-Native Database" [level=4] [ref=e1793]
+          - generic [ref=e1795]: Session
+          - generic [ref=e1796]:
+            - generic [ref=e1797] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1798]
+              - generic [ref=e1799]: CoC agreement
+            - button "Assign" [disabled] [ref=e1800]
+        - generic [ref=e1801]:
+          - 'heading "StatefulSets at Scale: Blue/Green Operators and Custom Autoscaling in Production" [level=4] [ref=e1802]'
+          - generic [ref=e1804]: Session
+          - generic [ref=e1805]:
+            - generic [ref=e1806] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1807]
+              - generic [ref=e1808]: CoC agreement
+            - button "Assign" [disabled] [ref=e1809]
+        - generic [ref=e1810]:
+          - 'heading "Empathy as Infrastructure: Platform Engineering in Lambda’s Hardware-First Culture" [level=4] [ref=e1811]'
+          - generic [ref=e1813]: Session
+          - generic [ref=e1814]:
+            - generic [ref=e1815] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1816]
+              - generic [ref=e1817]: CoC agreement
+            - button "Assign" [disabled] [ref=e1818]
+        - generic [ref=e1819]:
+          - 'heading "Kubernetes Is Expensive,Until It Isn’t: Lessons from Optimizing EKS at Scale" [level=4] [ref=e1820]'
+          - generic [ref=e1822]: Session
+          - generic [ref=e1823]:
+            - generic [ref=e1824] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1825]
+              - generic [ref=e1826]: CoC agreement
+            - button "Assign" [disabled] [ref=e1827]
+        - generic [ref=e1828]:
+          - heading "What information are package & container registries hiding from you?" [level=4] [ref=e1829]
+          - generic [ref=e1831]: Session
+          - generic [ref=e1832]:
+            - generic [ref=e1833] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1834]
+              - generic [ref=e1835]: CoC agreement
+            - button "Assign" [disabled] [ref=e1836]
+        - generic [ref=e1837]:
+          - heading "Scaling Production RAG Systems with Kubernetes" [level=4] [ref=e1838]
+          - generic [ref=e1840]: Lightning Talk
+          - generic [ref=e1841]:
+            - generic [ref=e1842] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1843]
+              - generic [ref=e1844]: CoC agreement
+            - button "Assign" [disabled] [ref=e1845]
+        - generic [ref=e1846]:
+          - heading "Building AI-Native, Kubernetes-First Platforms for PEs, SREs, and Developers" [level=4] [ref=e1847]
+          - generic [ref=e1849]: Session
+          - generic [ref=e1850]:
+            - generic [ref=e1851] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1852]
+              - generic [ref=e1853]: CoC agreement
+            - button "Assign" [disabled] [ref=e1854]
+        - generic [ref=e1855]:
+          - heading "Can you trust your coding agent to deploy k8s" [level=4] [ref=e1856]
+          - generic [ref=e1857]:
+            - generic [ref=e1858]: Session
+            - generic [ref=e1859]: LOCAL
+          - generic [ref=e1860]:
+            - generic [ref=e1861] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1862]
+              - generic [ref=e1863]: CoC agreement
+            - button "Assign" [disabled] [ref=e1864]
+        - generic [ref=e1865]:
+          - 'heading "No More War Rooms: Kubernetes MCP Servers + Agentic AI for Autonomous Multi-Cluster Remediation" [level=4] [ref=e1866]'
+          - generic [ref=e1868]: Lightning Talk
+          - generic [ref=e1869]:
+            - generic [ref=e1870] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1871]
+              - generic [ref=e1872]: CoC agreement
+            - button "Assign" [disabled] [ref=e1873]
+        - generic [ref=e1874]:
+          - 'heading "What is Sovereign AI?: How to Stay in Control and Protect Sensitive Data" [level=4] [ref=e1875]'
+          - generic [ref=e1877]: Session
+          - generic [ref=e1878]:
+            - generic [ref=e1879] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1880]
+              - generic [ref=e1881]: CoC agreement
+            - button "Assign" [disabled] [ref=e1882]
+        - generic [ref=e1883]:
+          - heading "Overcoming the Fallacies of Distributed Systems with Chaos Mesh and Kubernetes" [level=4] [ref=e1884]
+          - generic [ref=e1885]:
+            - generic [ref=e1886]: Session
+            - generic [ref=e1887]: LOCAL
+          - generic [ref=e1888]:
+            - generic [ref=e1889] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1890]
+              - generic [ref=e1891]: CoC agreement
+            - button "Assign" [disabled] [ref=e1892]
+        - generic [ref=e1893]:
+          - 'heading "Sustainable Distributed Tracing: Resource-Efficient Open Source Alternatives" [level=4] [ref=e1894]'
+          - generic [ref=e1896]: Lightning Talk
+          - generic [ref=e1897]:
+            - generic [ref=e1898] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1899]
+              - generic [ref=e1900]: CoC agreement
+            - button "Assign" [disabled] [ref=e1901]
+        - generic [ref=e1902]:
+          - heading "Who Goes There? Actively Detecting Intruders With Cyber Deception Tools" [level=4] [ref=e1903]
+          - generic [ref=e1905]: Session
+          - generic [ref=e1906]:
+            - generic [ref=e1907] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1908]
+              - generic [ref=e1909]: CoC agreement
+            - button "Assign" [disabled] [ref=e1910]
+        - generic [ref=e1911]:
+          - heading "Engineering a High Performance Feedback Loop for Your Platform" [level=4] [ref=e1912]
+          - generic [ref=e1914]: Session
+          - generic [ref=e1915]:
+            - generic [ref=e1916] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1917]
+              - generic [ref=e1918]: CoC agreement
+            - button "Assign" [disabled] [ref=e1919]
+        - generic [ref=e1920]:
+          - 'heading "Are You AI Ready?: How to Design AI Infrastructure with DevOps Principles" [level=4] [ref=e1921]'
+          - generic [ref=e1923]: Session
+          - generic [ref=e1924]:
+            - generic [ref=e1925] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1926]
+              - generic [ref=e1927]: CoC agreement
+            - button "Assign" [disabled] [ref=e1928]
+        - generic [ref=e1929]:
+          - heading "Human-AI Collaboration for Fraud Detection on Cloud-Native Platforms" [level=4] [ref=e1930]
+          - generic [ref=e1932]: Session
+          - generic [ref=e1933]:
+            - generic [ref=e1934] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1935]
+              - generic [ref=e1936]: CoC agreement
+            - button "Assign" [disabled] [ref=e1937]
+        - generic [ref=e1938]:
+          - 'heading "Better Together: Leveraging Your Observability Tools as a SIEM" [level=4] [ref=e1939]'
+          - generic [ref=e1941]: Session
+          - generic [ref=e1942]:
+            - generic [ref=e1943] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1944]
+              - generic [ref=e1945]: CoC agreement
+            - button "Assign" [disabled] [ref=e1946]
+        - generic [ref=e1947]:
+          - heading "Real-World OpenTelemetry Collector Extensions from Logs to Spans" [level=4] [ref=e1948]
+          - generic [ref=e1950]: Session
+          - generic [ref=e1951]:
+            - generic [ref=e1952] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1953]
+              - generic [ref=e1954]: CoC agreement
+            - button "Assign" [disabled] [ref=e1955]
+        - generic [ref=e1956]:
+          - heading "Type-safe Postgres access in cloud-native applications with sqlc" [level=4] [ref=e1957]
+          - generic [ref=e1959]: Session
+          - generic [ref=e1960]:
+            - generic [ref=e1961] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1962]
+              - generic [ref=e1963]: CoC agreement
+            - button "Assign" [disabled] [ref=e1964]
+        - generic [ref=e1965]:
+          - 'heading "The Future of Observability is Open: Iceberg and OpenTelemetry" [level=4] [ref=e1966]'
+          - generic [ref=e1968]: Session
+          - generic [ref=e1969]:
+            - generic [ref=e1970] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1971]
+              - generic [ref=e1972]: CoC agreement
+            - button "Assign" [disabled] [ref=e1973]
+        - generic [ref=e1974]:
+          - heading "How to Use an AI Assistant with Your Monitoring System" [level=4] [ref=e1975]
+          - generic [ref=e1977]: Session
+          - generic [ref=e1978]:
+            - generic [ref=e1979] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1980]
+              - generic [ref=e1981]: CoC agreement
+            - button "Assign" [disabled] [ref=e1982]
+        - generic [ref=e1983]:
+          - heading "The End of Static Pipelines - AI Inside the OTel Collector" [level=4] [ref=e1984]
+          - generic [ref=e1986]: Session
+          - generic [ref=e1987]:
+            - generic [ref=e1988] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1989]
+              - generic [ref=e1990]: CoC agreement
+            - button "Assign" [disabled] [ref=e1991]
+        - generic [ref=e1992]:
+          - 'heading "Serverless Platforms: Functions, Containers, and WASM Oh My!" [level=4] [ref=e1993]'
+          - generic [ref=e1995]: Session
+          - generic [ref=e1996]:
+            - generic [ref=e1997] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e1998]
+              - generic [ref=e1999]: CoC agreement
+            - button "Assign" [disabled] [ref=e2000]
+        - generic [ref=e2001]:
+          - heading "Not Auto-Healing — But Smart Enough to Tell You What to Fix" [level=4] [ref=e2002]
+          - generic [ref=e2004]: Session
+          - generic [ref=e2005]:
+            - generic [ref=e2006] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2007]
+              - generic [ref=e2008]: CoC agreement
+            - button "Assign" [disabled] [ref=e2009]
+        - generic [ref=e2010]:
+          - 'heading "The AI ROI Reality Check: What the Numbers Actually Say" [level=4] [ref=e2011]'
+          - generic [ref=e2013]: Session
+          - generic [ref=e2014]:
+            - generic [ref=e2015] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2016]
+              - generic [ref=e2017]: CoC agreement
+            - button "Assign" [disabled] [ref=e2018]
+        - generic [ref=e2019]:
+          - heading "Multi-Arch KubeVirt and CDI" [level=4] [ref=e2020]
+          - generic [ref=e2021]:
+            - generic [ref=e2022]: Lightning Talk
+            - generic [ref=e2023]: LOCAL
+          - generic [ref=e2024]:
+            - generic [ref=e2025] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2026]
+              - generic [ref=e2027]: CoC agreement
+            - button "Assign" [disabled] [ref=e2028]
+        - generic [ref=e2029]:
+          - 'heading "Infrastructure at Scale Using ArgoCD: Master-Slave Architecture & App of Apps" [level=4] [ref=e2030]'
+          - generic [ref=e2032]: Session
+          - generic [ref=e2033]:
+            - generic [ref=e2034] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2035]
+              - generic [ref=e2036]: CoC agreement
+            - button "Assign" [disabled] [ref=e2037]
+        - generic [ref=e2038]:
+          - 'heading "10 Billion Downloads: Insights and Trends in Open Source" [level=4] [ref=e2039]'
+          - generic [ref=e2041]: Session
+          - generic [ref=e2042]:
+            - generic [ref=e2043] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2044]
+              - generic [ref=e2045]: CoC agreement
+            - button "Assign" [disabled] [ref=e2046]
+        - generic [ref=e2047]:
+          - 'heading "Shift-Left Kubernetes Security: From Threat Modeling to Supply Chain Guardrails" [level=4] [ref=e2048]'
+          - generic [ref=e2050]: Session
+          - generic [ref=e2051]:
+            - generic [ref=e2052] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2053]
+              - generic [ref=e2054]: CoC agreement
+            - button "Assign" [disabled] [ref=e2055]
+        - generic [ref=e2056]:
+          - 'heading "From POC to Production: Gateway API in Action" [level=4] [ref=e2057]'
+          - generic [ref=e2059]: Session
+          - generic [ref=e2060]:
+            - generic [ref=e2061] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2062]
+              - generic [ref=e2063]: CoC agreement
+            - button "Assign" [disabled] [ref=e2064]
+        - generic [ref=e2065]:
+          - heading "Event-Driven Kubernetes Operators as a Platform Engineering Primitive" [level=4] [ref=e2066]
+          - generic [ref=e2068]: Session
+          - generic [ref=e2069]:
+            - generic [ref=e2070] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2071]
+              - generic [ref=e2072]: CoC agreement
+            - button "Assign" [disabled] [ref=e2073]
+        - generic [ref=e2074]:
+          - heading "Building a Production Multi-Agent Debugging System for Kubernetes with Semantic Kernel" [level=4] [ref=e2075]
+          - generic [ref=e2077]: Session
+          - generic [ref=e2078]:
+            - generic [ref=e2079] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2080]
+              - generic [ref=e2081]: CoC agreement
+            - button "Assign" [disabled] [ref=e2082]
+        - generic [ref=e2083]:
+          - heading "From Model Transparency to Decision Justification in Cloud-Native AI" [level=4] [ref=e2084]
+          - generic [ref=e2086]: Session
+          - generic [ref=e2087]:
+            - generic [ref=e2088] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2089]
+              - generic [ref=e2090]: CoC agreement
+            - button "Assign" [disabled] [ref=e2091]
+        - generic [ref=e2092]:
+          - 'heading "AI-Augmented Replatforming: Modernizing Enterprise Workloads with Kubernetes" [level=4] [ref=e2093]'
+          - generic [ref=e2095]: Session
+          - generic [ref=e2096]:
+            - generic [ref=e2097] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2098]
+              - generic [ref=e2099]: CoC agreement
+            - button "Assign" [disabled] [ref=e2100]
+        - generic [ref=e2101]:
+          - 'heading "The Hidden Cost of AI Pipelines: Controlling ML Compute with Kubernetes" [level=4] [ref=e2102]'
+          - generic [ref=e2104]: Session
+          - generic [ref=e2105]:
+            - generic [ref=e2106] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2107]
+              - generic [ref=e2108]: CoC agreement
+            - button "Assign" [disabled] [ref=e2109]
+        - generic [ref=e2110]:
+          - 'heading "Control Plane Intrusion: Hardening Authentication and Security in Kubernetes" [level=4] [ref=e2111]'
+          - generic [ref=e2113]: Session
+          - generic [ref=e2114]:
+            - generic [ref=e2115] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2116]
+              - generic [ref=e2117]: CoC agreement
+            - button "Assign" [disabled] [ref=e2118]
+        - generic [ref=e2119]:
+          - 'heading "Unleashing the Future of Kubernetes Networking: How GatewayAPI Transforms Pod Exposure" [level=4] [ref=e2120]'
+          - generic [ref=e2122]: Session
+          - generic [ref=e2123]:
+            - generic [ref=e2124] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2125]
+              - generic [ref=e2126]: CoC agreement
+            - button "Assign" [disabled] [ref=e2127]
+        - generic [ref=e2128]:
+          - 'heading "From Scripted to Smart: How to Systematically Humanize Your AI Sales Agent" [level=4] [ref=e2129]'
+          - generic [ref=e2131]: Session
+          - generic [ref=e2132]:
+            - generic [ref=e2133] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2134]
+              - generic [ref=e2135]: CoC agreement
+            - button "Assign" [disabled] [ref=e2136]
+        - generic [ref=e2137]:
+          - heading "What Does ‘Cloud Native’ Mean for Databases? Let’s Look at Code and Find Out!" [level=4] [ref=e2138]
+          - generic [ref=e2140]: Session
+          - generic [ref=e2141]:
+            - generic [ref=e2142] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2143]
+              - generic [ref=e2144]: CoC agreement
+            - button "Assign" [disabled] [ref=e2145]
+        - generic [ref=e2146]:
+          - 'heading "Operating Kubernetes at Scale: Lessons from the EKS Control Plane" [level=4] [ref=e2147]'
+          - generic [ref=e2149]: Session
+          - generic [ref=e2150]:
+            - generic [ref=e2151] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2152]
+              - generic [ref=e2153]: CoC agreement
+            - button "Assign" [disabled] [ref=e2154]
+        - generic [ref=e2155]:
+          - heading "Tracing the Internals of a Cloud-Native Database" [level=4] [ref=e2156]
+          - generic [ref=e2158]: Session
+          - generic [ref=e2159]:
+            - generic [ref=e2160] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2161]
+              - generic [ref=e2162]: CoC agreement
+            - button "Assign" [disabled] [ref=e2163]
+        - generic [ref=e2164]:
+          - 'heading "Fast, Consistent, and Scalable: E2E Testing with Kubernetes and networking magic" [level=4] [ref=e2165]'
+          - generic [ref=e2166]:
+            - generic [ref=e2167]: Lightning Talk
+            - generic [ref=e2168]: RETURNING
+            - generic [ref=e2169]: LOCAL
+          - generic [ref=e2170]:
+            - generic [ref=e2171] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2172]
+              - generic [ref=e2173]: CoC agreement
+            - button "Assign" [disabled] [ref=e2174]
+        - generic [ref=e2175]:
+          - heading "Optimizing observability costs with OpenTelemetry" [level=4] [ref=e2176]
+          - generic [ref=e2178]: Session
+          - generic [ref=e2179]:
+            - generic [ref=e2180] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2181]
+              - generic [ref=e2182]: CoC agreement
+            - button "Assign" [disabled] [ref=e2183]
+        - generic [ref=e2184]:
+          - heading "From Zero Trust to SPIFFE" [level=4] [ref=e2185]
+          - generic [ref=e2187]: Session
+          - generic [ref=e2188]:
+            - generic [ref=e2189] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2190]
+              - generic [ref=e2191]: CoC agreement
+            - button "Assign" [disabled] [ref=e2192]
+        - generic [ref=e2193]:
+          - 'heading "No kubectl, No Problem: The Future with Conversational Kubernetes" [level=4] [ref=e2194]'
+          - generic [ref=e2195]:
+            - generic [ref=e2196]: Session
+            - generic [ref=e2197]: RETURNING
+          - generic [ref=e2198]:
+            - generic [ref=e2199] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2200]
+              - generic [ref=e2201]: CoC agreement
+            - button "Assign" [disabled] [ref=e2202]
+        - generic [ref=e2203]:
+          - 'heading "Building a Sturdier Cloud with AWS EKS and Karpenter: Engineering Cost-Savings into Your Clusters" [level=4] [ref=e2204]'
+          - generic [ref=e2205]:
+            - generic [ref=e2206]: Lightning Talk
+            - generic [ref=e2207]: LOCAL
+          - generic [ref=e2208]:
+            - generic [ref=e2209] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2210]
+              - generic [ref=e2211]: CoC agreement
+            - button "Assign" [disabled] [ref=e2212]
+        - generic [ref=e2213]:
+          - heading "Cost-Effective Monitoring in Kubernetes" [level=4] [ref=e2214]
+          - generic [ref=e2216]: Session
+          - generic [ref=e2217]:
+            - generic [ref=e2218] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2219]
+              - generic [ref=e2220]: CoC agreement
+            - button "Assign" [disabled] [ref=e2221]
+        - generic [ref=e2222]:
+          - 'heading "Accelerating Innovation: How Event-Driven Architecture Supercharges Time to Market" [level=4] [ref=e2223]'
+          - generic [ref=e2225]: Session
+          - generic [ref=e2226]:
+            - generic [ref=e2227] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2228]
+              - generic [ref=e2229]: CoC agreement
+            - button "Assign" [disabled] [ref=e2230]
+        - generic [ref=e2231]:
+          - heading "Let's Build a Distributed Data Platform with ClickHouse & Kubernetes" [level=4] [ref=e2232]
+          - generic [ref=e2234]: Session
+          - generic [ref=e2235]:
+            - generic [ref=e2236] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2237]
+              - generic [ref=e2238]: CoC agreement
+            - button "Assign" [disabled] [ref=e2239]
+        - generic [ref=e2240]:
+          - 'heading "When Data Lies: Detecting Silent Corruption in AI Pipelines with Agentic Systems and Kubernetes" [level=4] [ref=e2241]'
+          - generic [ref=e2243]: Session
+          - generic [ref=e2244]:
+            - generic [ref=e2245] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2246]
+              - generic [ref=e2247]: CoC agreement
+            - button "Assign" [disabled] [ref=e2248]
+        - generic [ref=e2249]:
+          - 'heading "Stop Guessing, Start Measuring: Evaluations with Pydantic AI" [level=4] [ref=e2250]'
+          - generic [ref=e2252]: Session
+          - generic [ref=e2253]:
+            - generic [ref=e2254] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2255]
+              - generic [ref=e2256]: CoC agreement
+            - button "Assign" [disabled] [ref=e2257]
+        - generic [ref=e2258]:
+          - 'heading "Vector Search at Scale: What Actually Breaks in Production" [level=4] [ref=e2259]'
+          - generic [ref=e2261]: Session
+          - generic [ref=e2262]:
+            - generic [ref=e2263] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2264]
+              - generic [ref=e2265]: CoC agreement
+            - button "Assign" [disabled] [ref=e2266]
+        - generic [ref=e2267]:
+          - heading "Baby’s First Data Lakehouse - Learn About the New Tech for Big Data by Building It Yourself" [level=4] [ref=e2268]
+          - generic [ref=e2270]: Session
+          - generic [ref=e2271]:
+            - generic [ref=e2272] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2273]
+              - generic [ref=e2274]: CoC agreement
+            - button "Assign" [disabled] [ref=e2275]
+        - generic [ref=e2276]:
+          - 'heading "When Logging Becomes The Outage: Escaping the ECS Logging Trap" [level=4] [ref=e2277]'
+          - generic [ref=e2279]: Session
+          - generic [ref=e2280]:
+            - generic [ref=e2281] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2282]
+              - generic [ref=e2283]: CoC agreement
+            - button "Assign" [disabled] [ref=e2284]
+        - generic [ref=e2285]:
+          - heading "Secrets Synchronization in Kubernetes Using Open Source Controllers" [level=4] [ref=e2286]
+          - generic [ref=e2288]: Session
+          - generic [ref=e2289]:
+            - generic [ref=e2290] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2291]
+              - generic [ref=e2292]: CoC agreement
+            - button "Assign" [disabled] [ref=e2293]
+        - generic [ref=e2294]:
+          - 'heading "Squeeze Every Core: VPA + Advanced Scheduler + Karpenter for Maximum Cluster Efficiency" [level=4] [ref=e2295]'
+          - generic [ref=e2297]: Lightning Talk
+          - generic [ref=e2298]:
+            - generic [ref=e2299] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2300]
+              - generic [ref=e2301]: CoC agreement
+            - button "Assign" [disabled] [ref=e2302]
+        - generic [ref=e2303]:
+          - 'heading "Policy-as-Code in Kubernetes: Scaling Governance Without Friction" [level=4] [ref=e2304]'
+          - generic [ref=e2306]: Session
+          - generic [ref=e2307]:
+            - generic [ref=e2308] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2309]
+              - generic [ref=e2310]: CoC agreement
+            - button "Assign" [disabled] [ref=e2311]
+        - generic [ref=e2312]:
+          - 'heading "The Devil Was Never in the Details: Code, AI, and the Rise of the Deep Generalist" [level=4] [ref=e2313]'
+          - generic [ref=e2315]: Session
+          - generic [ref=e2316]:
+            - generic [ref=e2317] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2318]
+              - generic [ref=e2319]: CoC agreement
+            - button "Assign" [disabled] [ref=e2320]
+        - generic [ref=e2321]:
+          - 'heading "Valkey on Kubernetes: High-Performance, Low-Latency Deployments for Scalable Clusters" [level=4] [ref=e2322]'
+          - generic [ref=e2324]: Session
+          - generic [ref=e2325]:
+            - generic [ref=e2326] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2327]
+              - generic [ref=e2328]: CoC agreement
+            - button "Assign" [disabled] [ref=e2329]
+        - generic [ref=e2330]:
+          - 'heading "Magical Mystery Tour: A roundup of Observability Datastores" [level=4] [ref=e2331]'
+          - generic [ref=e2333]: Session
+          - generic [ref=e2334]:
+            - generic [ref=e2335] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2336]
+              - generic [ref=e2337]: CoC agreement
+            - button "Assign" [disabled] [ref=e2338]
+        - generic [ref=e2339]:
+          - 'heading "Scale Your AI Without Breaking the Bank: Setting Up AI Databases with TiDB" [level=4] [ref=e2340]'
+          - generic [ref=e2342]: Session
+          - generic [ref=e2343]:
+            - generic [ref=e2344] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2345]
+              - generic [ref=e2346]: CoC agreement
+            - button "Assign" [disabled] [ref=e2347]
+        - generic [ref=e2348]:
+          - 'heading "Green Pods: Architecting Sustainable Kubernetes for the AI Era" [level=4] [ref=e2349]'
+          - generic [ref=e2350]:
+            - generic [ref=e2351]: Session
+            - generic [ref=e2352]: RETURNING
+          - generic [ref=e2353]:
+            - generic [ref=e2354] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2355]
+              - generic [ref=e2356]: CoC agreement
+            - button "Assign" [disabled] [ref=e2357]
+        - generic [ref=e2358]:
+          - heading "Opensource cloudnative observability, there is a new cat in town!" [level=4] [ref=e2359]
+          - generic [ref=e2361]: Session
+          - generic [ref=e2362]:
+            - generic [ref=e2363] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2364]
+              - generic [ref=e2365]: CoC agreement
+            - button "Assign" [disabled] [ref=e2366]
+        - generic [ref=e2367]:
+          - 'heading "Building Real-Time AI Data Platforms on Kubernetes: From Batch ETL to Event-Driven Intelligence" [level=4] [ref=e2368]'
+          - generic [ref=e2370]: Session
+          - generic [ref=e2371]:
+            - generic [ref=e2372] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2373]
+              - generic [ref=e2374]: CoC agreement
+            - button "Assign" [disabled] [ref=e2375]
+        - generic [ref=e2376]:
+          - 'heading "Harmony in Chaos: Making MCP Orchestration LLM Ready" [level=4] [ref=e2377]'
+          - generic [ref=e2378]:
+            - generic [ref=e2379]: Session
+            - generic [ref=e2380]: RETURNING
+          - generic [ref=e2381]:
+            - generic [ref=e2382] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2383]
+              - generic [ref=e2384]: CoC agreement
+            - button "Assign" [disabled] [ref=e2385]
+        - generic [ref=e2386]:
+          - heading "Governance and Auditability of AI-Driven Retail Decision Pipelines in Cloud-Native Architectures" [level=4] [ref=e2387]
+          - generic [ref=e2389]: Panel
+          - generic [ref=e2390]:
+            - generic [ref=e2391] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2392]
+              - generic [ref=e2393]: CoC agreement
+            - button "Assign" [disabled] [ref=e2394]
+        - generic [ref=e2395]:
+          - heading "Adaptive Encryption Using Artificial Intelligence for Next-Generation Data Security" [level=4] [ref=e2396]
+          - generic [ref=e2398]: Session
+          - generic [ref=e2399]:
+            - generic [ref=e2400] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2401]
+              - generic [ref=e2402]: CoC agreement
+            - button "Assign" [disabled] [ref=e2403]
+        - generic [ref=e2404]:
+          - 'heading "Kobayashi Maru for Platform Owners: Making Upgrades Winnable with ClusterAPI and Chainsaw" [level=4] [ref=e2405]'
+          - generic [ref=e2407]: Session
+          - generic [ref=e2408]:
+            - generic [ref=e2409] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2410]
+              - generic [ref=e2411]: CoC agreement
+            - button "Assign" [disabled] [ref=e2412]
+        - generic [ref=e2413]:
+          - heading "Kubernetes API Server Bottlenecks You Didn’t Know You Had" [level=4] [ref=e2414]
+          - generic [ref=e2416]: Lightning Talk
+          - generic [ref=e2417]:
+            - generic [ref=e2418] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2419]
+              - generic [ref=e2420]: CoC agreement
+            - button "Assign" [disabled] [ref=e2421]
+        - generic [ref=e2422]:
+          - heading "Easy Mode Monitoring and Logging with Shiftmon" [level=4] [ref=e2423]
+          - generic [ref=e2425]: Session
+          - generic [ref=e2426]:
+            - generic [ref=e2427] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2428]
+              - generic [ref=e2429]: CoC agreement
+            - button "Assign" [disabled] [ref=e2430]
+        - generic [ref=e2431]:
+          - heading "Scaling Time Series Observability with Performance and Flexibility" [level=4] [ref=e2432]
+          - generic [ref=e2434]: Session
+          - generic [ref=e2435]:
+            - generic [ref=e2436] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2437]
+              - generic [ref=e2438]: CoC agreement
+            - button "Assign" [disabled] [ref=e2439]
+        - generic [ref=e2440]:
+          - heading "Building Autonomous, Observability-Driven AI Systems" [level=4] [ref=e2441]
+          - generic [ref=e2443]: Lightning Talk
+          - generic [ref=e2444]:
+            - generic [ref=e2445] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2446]
+              - generic [ref=e2447]: CoC agreement
+            - button "Assign" [disabled] [ref=e2448]
+        - generic [ref=e2449]:
+          - heading "Middleware Automation and DevOps for Intelligent Cloud-Native Systems" [level=4] [ref=e2450]
+          - generic [ref=e2452]: Session
+          - generic [ref=e2453]:
+            - generic [ref=e2454] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2455]
+              - generic [ref=e2456]: CoC agreement
+            - button "Assign" [disabled] [ref=e2457]
+        - generic [ref=e2458]:
+          - heading "The Future of Telecom Billing and Revenue Management Using Agentic AI in 2026" [level=4] [ref=e2459]
+          - generic [ref=e2461]: Lightning Talk
+          - generic [ref=e2462]:
+            - generic [ref=e2463] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2464]
+              - generic [ref=e2465]: CoC agreement
+            - button "Assign" [disabled] [ref=e2466]
+        - generic [ref=e2467]:
+          - 'heading "Direct Ingestion at Scale: Real-Time Thermal and Weather Streaming with Python and Snowpipe" [level=4] [ref=e2468]'
+          - generic [ref=e2470]: Lightning Talk
+          - generic [ref=e2471]:
+            - generic [ref=e2472] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2473]
+              - generic [ref=e2474]: CoC agreement
+            - button "Assign" [disabled] [ref=e2475]
+        - generic [ref=e2476]:
+          - 'heading "Debugging Production Incidents: A Kubernetes War Story" [level=4] [ref=e2477]'
+          - generic [ref=e2479]: Lightning Talk
+          - generic [ref=e2480]:
+            - generic [ref=e2481] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2482]
+              - generic [ref=e2483]: CoC agreement
+            - button "Assign" [disabled] [ref=e2484]
+        - generic [ref=e2485]:
+          - heading "Designing Cloud Native Integration Platforms with API Led Microservices" [level=4] [ref=e2486]
+          - generic [ref=e2488]: Session
+          - generic [ref=e2489]:
+            - generic [ref=e2490] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2491]
+              - generic [ref=e2492]: CoC agreement
+            - button "Assign" [disabled] [ref=e2493]
+        - generic [ref=e2494]:
+          - heading "Adaptive Vulnerability Management for Kubernetes Based Cloud Native Systems" [level=4] [ref=e2495]
+          - generic [ref=e2497]: Keynote Session
+          - generic [ref=e2498]:
+            - generic [ref=e2499] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2500]
+              - generic [ref=e2501]: CoC agreement
+            - button "Assign" [disabled] [ref=e2502]
+        - generic [ref=e2503]:
+          - 'heading "Governing AI Agents in Microsoft AI Foundry: From Experiment to Enterprise Control" [level=4] [ref=e2504]'
+          - generic [ref=e2506]: Session
+          - generic [ref=e2507]:
+            - generic [ref=e2508] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2509]
+              - generic [ref=e2510]: CoC agreement
+            - button "Assign" [disabled] [ref=e2511]
+        - generic [ref=e2512]:
+          - heading "Designing for Humans, Optimizing for AI" [level=4] [ref=e2513]
+          - generic [ref=e2515]: Sponsored Keynote
+          - generic [ref=e2516]:
+            - generic [ref=e2517] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2518]
+              - generic [ref=e2519]: CoC agreement
+            - button "Assign" [disabled] [ref=e2520]
+        - generic [ref=e2521]:
+          - 'heading "From Stress to Success: How Laughter Can Save Your Workplace (and Your Sanity)" [level=4] [ref=e2522]'
+          - generic [ref=e2524]: Keynote Session
+          - generic [ref=e2525]:
+            - generic [ref=e2526] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2527]
+              - generic [ref=e2528]: CoC agreement
+            - button "Assign" [disabled] [ref=e2529]
+        - generic [ref=e2530]:
+          - heading "Operating Microservices at Scale on Kubernetes (EKS)" [level=4] [ref=e2531]
+          - generic [ref=e2533]: Roundtable
+          - generic [ref=e2534]:
+            - generic [ref=e2535] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2536]
+              - generic [ref=e2537]: CoC agreement
+            - button "Assign" [disabled] [ref=e2538]
+        - generic [ref=e2539]:
+          - 'heading "Kubernetes at Your Fingertips: Getting Started Locally" [level=4] [ref=e2540]'
+          - generic [ref=e2541]:
+            - generic [ref=e2542]: Session
+            - generic [ref=e2543]: RETURNING
+          - generic [ref=e2544]:
+            - generic [ref=e2545] [cursor=pointer]:
+              - checkbox "CoC agreement" [ref=e2546]
+              - generic [ref=e2547]: CoC agreement
+            - button "Assign" [disabled] [ref=e2548]
+  - button "Open Next.js Dev Tools" [ref=e2554] [cursor=pointer]:
+    - img [ref=e2555]
+  - alert [ref=e2558]
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect } from '@playwright/test';
+  2  | 
+  3  | test.describe('Schedule Distribution and Analytics', () => {
+  4  |   test.beforeEach(async ({ page }) => {
+  5  |     await page.goto('/');
+  6  |     await expect(page.locator('h1')).toContainText('KCD NEW YORK');
+  7  |   });
+  8  | 
+  9  |   test('should show analytics with CFP data when no sessions are scheduled', async ({ page }) => {
+  10 |     await page.getByRole('button', { name: 'Analytics' }).click();
+  11 |     await expect(page.getByText('Gender Diversity')).toBeVisible();
+  12 |     await expect(page.getByText('Company Mix')).toBeVisible();
+  13 |     
+  14 |     // Check that values are populated (not just 0%)
+  15 |     const diversityValue = await page.locator('.analytics-view p').first().innerText();
+  16 |     expect(diversityValue).not.toEqual('0.0%');
+  17 |     expect(diversityValue).not.toEqual('NaN%');
+  18 |   });
+  19 | 
+  20 |   test('should show distribution targets in the timeline view', async ({ page }) => {
+  21 |     const sidebar = page.locator('.sidebar-targets');
+  22 |     await expect(sidebar.getByText('Distribution Targets')).toBeVisible();
+  23 |     
+  24 |     // Verify some target names (from Excel Distribution sheet)
+  25 |     await expect(sidebar.locator('.label-name').filter({ hasText: 'Session' }).first()).toBeVisible();
+  26 |     await expect(sidebar.locator('.label-name').filter({ hasText: 'Workshop' }).first()).toBeVisible();
+  27 |   });
+  28 | 
+  29 |   test('should update distribution tracker when a session is assigned', async ({ page }) => {
+  30 |     // Get initial count for "Session" in the sidebar targets
+  31 |     const sessionTracker = page.locator('.target-row[data-type="Session"]');
+  32 |     const initialText = await sessionTracker.locator('.count-text').innerText();
+  33 |     const initialCount = parseInt(initialText.split(' / ')[0]);
+  34 | 
+  35 |     // Perform an assignment
+  36 |     await page.getByRole('button', { name: 'Balanced Fill' }).click();
+  37 |     await page.waitForTimeout(2000);
+  38 | 
+  39 |     // Verify count increased
+  40 |     const finalText = await sessionTracker.locator('.count-text').innerText();
+  41 |     const finalCount = parseInt(finalText.split(' / ')[0]);
+  42 |     expect(finalCount).toBeGreaterThan(initialCount);
+  43 |   });
+  44 | 
+  45 |   test('should enforce space constraints on drag and drop', async ({ page }) => {
+  46 |     // Configure a room to only allow "Workshop"
+  47 |     await page.getByRole('button', { name: 'Spaces' }).click();
+  48 |     const forumCard = page.locator('.venue-card').filter({ hasText: /FORUM/i });
+  49 |     await forumCard.locator('.configure-room-btn').click();
+  50 |     
+  51 |     // In the modal, uncheck everything except Workshop
+  52 |     const checkboxes = page.locator('input[type="checkbox"]');
+  53 |     for (let i = 0; i < await checkboxes.count(); i++) {
+  54 |         const checkbox = checkboxes.nth(i);
+  55 |         if (await checkbox.isChecked()) {
+  56 |             await checkbox.click();
+  57 |         }
+  58 |     }
+  59 |     // Check "Workshop"
+  60 |     await page.locator('label:has-text("Workshop")').click();
+  61 |     await page.getByRole('button', { name: 'Save Config' }).click();
+  62 | 
+  63 |     // Go back to timeline
+  64 |     await page.getByRole('button', { name: 'Timeline' }).click();
+  65 | 
+  66 |     // In the matching modal for THE FORUM, only "Workshop" sessions should be visible
+  67 |     const emptySlot = page.locator('.slot-container[data-room*="FORUM" i]').locator('.assign-trigger-btn').first();
+  68 |     await emptySlot.click();
+  69 |     
+> 70 |     await expect(page.getByText('Assign Session')).toBeVisible();
+     |                                                    ^ Error: expect(locator).toBeVisible() failed
+  71 |     
+  72 |     const modalContent = page.locator('.matching-proposal-list');
+  73 |     // Verify "Session" type tags are not present if they don't match Workshop
+  74 |     await expect(modalContent.locator('.modal-type-tag').filter({ hasText: 'Session' })).toHaveCount(0);
+  75 |     await expect(modalContent.locator('.modal-type-tag').filter({ hasText: 'Workshop' }).first()).toBeVisible();
+  76 |   });
+  77 | });
+  78 | 
+```
